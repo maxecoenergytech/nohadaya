@@ -23,13 +23,23 @@
       isNewSession = true;
     }
 
-    // 3. Detect Device & Traffic Source
+    // 3. Detect Device & Traffic Source (UTM-first, then Referrer)
     const isMobile = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
     const deviceType = isMobile ? 'Mobile' : 'Desktop';
-    
+
+    const urlParams = new URLSearchParams(window.location.search);
+    const utmSource = (urlParams.get('utm_source') || '').toLowerCase().trim();
+    const utmMedium = (urlParams.get('utm_medium') || '').toLowerCase().trim();
+    const utmCampaign = (urlParams.get('utm_campaign') || '').trim();
+
     let referrer = document.referrer || 'Direct';
     let source = 'Direct';
-    if (referrer.includes('google.')) source = 'Google Search';
+    if (utmSource === 'instagram' || utmSource === 'ig') source = 'Instagram';
+    else if (utmSource === 'whatsapp' || utmSource === 'wa') source = 'WhatsApp';
+    else if (utmSource === 'facebook' || utmSource === 'fb') source = 'Facebook';
+    else if (utmSource === 'gbp' || utmSource === 'google') source = 'Google Search';
+    else if (utmSource) source = utmSource.charAt(0).toUpperCase() + utmSource.slice(1);
+    else if (referrer.includes('google.')) source = 'Google Search';
     else if (referrer.includes('facebook.') || referrer.includes('fb.')) source = 'Facebook';
     else if (referrer.includes('instagram.')) source = 'Instagram';
     else if (referrer.includes('wa.me') || referrer.includes('whatsapp')) source = 'WhatsApp';
@@ -69,6 +79,12 @@
     // Source breakdown
     stats.sources = stats.sources || {};
     stats.sources[source] = (stats.sources[source] || 0) + 1;
+
+    // Campaign breakdown (UTM)
+    if (utmCampaign) {
+      stats.campaigns = stats.campaigns || {};
+      stats.campaigns[utmCampaign] = (stats.campaigns[utmCampaign] || 0) + 1;
+    }
 
     // Device breakdown
     stats.devices = stats.devices || {};
