@@ -281,6 +281,13 @@
   <div class="sec-in">
     
     <!-- 9 CATEGORY FILTER TABS -->
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; margin-bottom:14px;">
+      <span style="font-size:0.85rem; font-weight:700; color:var(--text-mid);">Browse by Category or Event:</span>
+      <a href="/erp-admin.html?tab=gallery" style="background:linear-gradient(135deg, #1B4332, #0d281a); color:#fff; padding:7px 16px; border-radius:20px; font-size:0.8rem; font-weight:700; text-decoration:none; border:1px solid #D4AF37;">🔐 Admin: Upload Event Photos</a>
+    </div>
+    <div id="eventFilterBar" style="display:none; flex-wrap:wrap; gap:8px; justify-content:center; margin-bottom:18px; padding:12px; background:rgba(212,175,55,0.08); border:1px dashed #D4AF37; border-radius:14px;">
+      <!-- Dynamic Event Name pills injected here -->
+    </div>
     <div class="filter-tabs">
       <button class="filter-btn active" onclick="filterGallery('all')">All Photos &amp; Videos</button>
       <button class="filter-btn" onclick="filterGallery('videos')">🎬 Videos &amp; Reels</button>
@@ -621,5 +628,63 @@ function filterGallery(category) {
 </script>
 
   <script src="../js/tracker.js" defer></script>
+
+<script>
+/* ══════ DYNAMIC EVENT GALLERY LOADER ══════ */
+function loadUploadedEventPhotos() {
+  let photos = [];
+  try {
+    photos = JSON.parse(localStorage.getItem('NOHADAYA_GALLERY_EVENTS_V1') || '[]');
+  } catch (e) { photos = []; }
+
+  if (!photos.length) return;
+
+  const grid = document.getElementById('galleryGrid');
+  const eventBar = document.getElementById('eventFilterBar');
+  if (!grid) return;
+
+  // Collect unique event names
+  const eventNames = [...new Set(photos.map(p => p.eventName).filter(Boolean))];
+
+  if (eventBar && eventNames.length > 0) {
+    eventBar.style.display = 'flex';
+    eventBar.innerHTML = `<span style="font-size:0.8rem; font-weight:800; color:#1B4332; align-self:center; margin-right:4px;">🎉 Events:</span>` +
+      eventNames.map(ev => `<button type="button" class="filter-btn" style="font-size:0.8rem; padding:6px 14px;" onclick="filterByEventName('${ev.replace(/'/g, "\'")}', this)">${ev}</button>`).join('');
+  }
+
+  // Prepend uploaded photos to galleryGrid
+  const html = photos.map(p => `
+    <div class="gallery-item" data-category="${p.category || 'events'} events" data-event="${(p.eventName || '').replace(/"/g, '&quot;')}">
+      <div class="gallery-thumb">
+        <img src="${p.dataUrl}" alt="${p.caption || p.eventName}" loading="lazy" />
+        <span class="gallery-cat-tag">🎉 ${p.eventName}</span>
+      </div>
+      <div class="gallery-caption">
+        <strong>${p.caption || p.eventName}</strong>
+        <div style="font-size:0.75rem; color:#64748b; margin-top:3px;">Event: ${p.eventName} · ${p.date || ''}</div>
+      </div>
+    </div>
+  `).join('');
+
+  grid.insertAdjacentHTML('afterbegin', html);
+}
+
+function filterByEventName(eventName, btnEl) {
+  const items = document.querySelectorAll('.gallery-item');
+  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+  if (btnEl) btnEl.classList.add('active');
+
+  items.forEach(item => {
+    if (item.getAttribute('data-event') === eventName) {
+      item.style.display = 'flex';
+    } else {
+      item.style.display = 'none';
+    }
+  });
+}
+
+document.addEventListener('DOMContentLoaded', loadUploadedEventPhotos);
+</script>
+
 </body>
 </html>

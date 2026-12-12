@@ -1063,6 +1063,11 @@
             <span>📦</span>
             <span>Package Management</span>
           </button>
+          <button type="button" class="nav-tab-btn" data-tab="gallery">
+            <span>📸</span>
+            <span>Gallery &amp; Events</span>
+            <span class="tab-badge" id="badgeGallery">0</span>
+          </button>
           <button type="button" class="nav-tab-btn" data-tab="users">
             <span>🔐</span>
             <span>User &amp; Staff Access</span>
@@ -1719,6 +1724,71 @@
 
 
   <!-- Modal: Add / Edit Staff User -->
+  
+    <!-- ════════ TAB 9: GALLERY & EVENTS MANAGER ════════ -->
+    <div class="tab-view" id="tab-gallery">
+      <div class="card" style="margin-bottom: 24px;">
+        <div class="card-header" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px;">
+          <div>
+            <h2 style="margin:0; font-size:1.35rem; color:var(--primary-dark);">📸 Website Gallery &amp; Event Photos Manager</h2>
+            <p style="margin:4px 0 0; font-size:0.85rem; color:var(--text-muted);">Upload photos directly to your website gallery organized by <strong>Event Name</strong>.</p>
+          </div>
+          <a href="../gallery/" target="_blank" class="btn btn-outline btn-sm" style="text-decoration:none;">🌐 View Live Gallery ↗</a>
+        </div>
+
+        <form id="erpGalleryUploadForm" onsubmit="handleErpGalleryUpload(event)" style="padding:20px; background:#f8fafc; border-radius:12px; border:1px solid #e2e8f0; margin-top:16px;">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Event Name * <small style="color:var(--text-muted);">(Visitors can filter by this name)</small></label>
+              <input type="text" id="gal-event-name" list="gal-event-suggestions" class="form-control" required placeholder="e.g. Annual Day 2026, Yoga Day Celebration, Abacus Competition">
+              <datalist id="gal-event-suggestions"></datalist>
+            </div>
+            <div class="form-group">
+              <label>Gallery Category *</label>
+              <select id="gal-category" class="form-control" required>
+                <option value="events">🎉 Events &amp; Celebrations</option>
+                <option value="competitions">🏆 Competitions &amp; Awards</option>
+                <option value="workshops">🛠️ Workshops &amp; Seminars</option>
+                <option value="yoga">🧘 Yoga Classes</option>
+                <option value="abacus">🔢 Abacus Classes</option>
+                <option value="calligraphy">✍️ Calligraphy &amp; Handwriting</option>
+                <option value="students">🎒 Students &amp; Batch Life</option>
+                <option value="studio">🏛️ Studio &amp; Facilities</option>
+                <option value="certificates">📜 Certificates &amp; Felicitation</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label>Photo Caption / Description <small style="color:var(--text-muted);">(Optional)</small></label>
+              <input type="text" id="gal-caption" class="form-control" placeholder="e.g. Students receiving medals at District Abacus Championship">
+            </div>
+            <div class="form-group">
+              <label>Select Photos (Multiple Allowed) *</label>
+              <input type="file" id="gal-files" class="form-control" accept="image/*" multiple required style="padding:8px;">
+            </div>
+          </div>
+
+          <div style="display:flex; justify-content:flex-end; gap:12px; margin-top:10px;">
+            <button type="submit" class="btn btn-primary" id="gal-upload-btn">📤 Upload to Website Gallery</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- Uploaded Events List -->
+      <div class="card">
+        <div class="card-header" style="display:flex; justify-content:space-between; align-items:center;">
+          <h3 style="margin:0; font-size:1.1rem;">🗂️ Uploaded Event Albums &amp; Photos</h3>
+          <span id="gal-total-count" style="font-size:0.85rem; font-weight:700; color:var(--primary);">0 Photos</span>
+        </div>
+        <div id="erpGalleryAlbumsContainer" style="margin-top:16px; display:flex; flex-direction:column; gap:20px;">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </div>
+
+
   <div class="modal-backdrop" id="modalUser">
     <div class="modal-box" style="max-width: 520px;">
       <div class="modal-head">
@@ -4761,7 +4831,7 @@ function renderVisitorStats() {
 
 </script>
   </div><!-- End #erpApp -->
-  <script src="js/tracker.js" defer>
+  <script src="../js/tracker.js" defer>
 function openVisitorModal() {
   const modal = document.getElementById('visitorAnalyticsModal');
   if (modal) {
@@ -4919,7 +4989,7 @@ function renderVisitorStats() {
     localStorage.removeItem('nohadaya_crm_session');
 
     alert("🔒 Session Expired: You have been automatically logged out due to 5 minutes of inactivity for security.");
-    window.location.href = 'portal-login.html';
+    window.location.href = '../portal-login.html';
   }
 
   // Active user interaction listeners to reset the 5-minute countdown
@@ -4930,6 +5000,173 @@ function renderVisitorStats() {
   // Start initial timer on page load
   resetInactivityTimer();
 })();
+</script>
+
+
+<script>
+/* ══════════════════════════════════════════════════════════
+   GALLERY & EVENTS ADMIN MANAGER
+   ══════════════════════════════════════════════════════════ */
+const GALLERY_STORAGE_KEY = 'NOHADAYA_GALLERY_EVENTS_V1';
+
+function getGalleryPhotos() {
+  try {
+    return JSON.parse(localStorage.getItem(GALLERY_STORAGE_KEY) || '[]');
+  } catch (e) {
+    return [];
+  }
+}
+
+function saveGalleryPhotos(list) {
+  localStorage.setItem(GALLERY_STORAGE_KEY, JSON.stringify(list));
+  renderErpGalleryManager();
+}
+
+function compressImageFile(file, maxDim = 1000, quality = 0.78) {
+  return new Promise((resolve, reject) => {
+    const reader = new FileReader();
+    reader.onload = function(e) {
+      const img = new Image();
+      img.onload = function() {
+        let w = img.width;
+        let h = img.height;
+        if (w > maxDim || h > maxDim) {
+          if (w > h) {
+            h = Math.round((h * maxDim) / w);
+            w = maxDim;
+          } else {
+            w = Math.round((w * maxDim) / h);
+            h = maxDim;
+          }
+        }
+        const canvas = document.createElement('canvas');
+        canvas.width = w;
+        canvas.height = h;
+        const ctx = canvas.getContext('2d');
+        ctx.drawImage(img, 0, 0, w, h);
+        resolve(canvas.toDataURL('image/jpeg', quality));
+      };
+      img.onerror = reject;
+      img.src = e.target.result;
+    };
+    reader.onerror = reject;
+    reader.readAsDataURL(file);
+  });
+}
+
+async function handleErpGalleryUpload(e) {
+  e.preventDefault();
+  const eventName = document.getElementById('gal-event-name').value.trim();
+  const category = document.getElementById('gal-category').value;
+  const captionInput = document.getElementById('gal-caption').value.trim();
+  const filesInput = document.getElementById('gal-files');
+  const btn = document.getElementById('gal-upload-btn');
+
+  if (!eventName || !filesInput.files.length) return;
+
+  btn.disabled = true;
+  btn.textContent = '⏳ Compressing & Uploading...';
+
+  try {
+    const existing = getGalleryPhotos();
+    const today = new Date().toISOString().slice(0, 10);
+
+    for (let i = 0; i < filesInput.files.length; i++) {
+      const file = filesInput.files[i];
+      const dataUrl = await compressImageFile(file);
+      existing.unshift({
+        id: 'gal_' + Date.now() + '_' + i,
+        eventName: eventName,
+        category: category,
+        caption: captionInput || eventName,
+        date: today,
+        dataUrl: dataUrl
+      });
+    }
+
+    saveGalleryPhotos(existing);
+    document.getElementById('erpGalleryUploadForm').reset();
+    alert(`✅ Successfully uploaded ${filesInput.files.length} photo(s) to event "${eventName}"!`);
+  } catch (err) {
+    alert('⚠️ Upload failed: ' + err.message + '. Try uploading fewer or smaller images.');
+  } finally {
+    btn.disabled = false;
+    btn.textContent = '📤 Upload to Website Gallery';
+  }
+}
+
+function deleteGalleryPhoto(photoId) {
+  if (!confirm('Remove this photo from the website gallery?')) return;
+  const list = getGalleryPhotos().filter(p => p.id !== photoId);
+  saveGalleryPhotos(list);
+}
+
+function deleteGalleryEvent(eventName) {
+  if (!confirm(`Delete ALL photos under event "${eventName}"?`)) return;
+  const list = getGalleryPhotos().filter(p => p.eventName !== eventName);
+  saveGalleryPhotos(list);
+}
+
+function renderErpGalleryManager() {
+  const list = getGalleryPhotos();
+  const badge = document.getElementById('badgeGallery');
+  const countEl = document.getElementById('gal-total-count');
+  const container = document.getElementById('erpGalleryAlbumsContainer');
+  const datalist = document.getElementById('gal-event-suggestions');
+
+  if (badge) badge.textContent = list.length;
+  if (countEl) countEl.textContent = `${list.length} Photo${list.length === 1 ? '' : 's'}`;
+
+  // Group by eventName
+  const groups = {};
+  list.forEach(item => {
+    const ev = item.eventName || 'General Event';
+    if (!groups[ev]) groups[ev] = [];
+    groups[ev].push(item);
+  });
+
+  if (datalist) {
+    datalist.innerHTML = Object.keys(groups).map(ev => `<option value="${ev.replace(/"/g, '&quot;')}">`).join('');
+  }
+
+  if (!container) return;
+  if (list.length === 0) {
+    container.innerHTML = '<div style="text-align:center; padding:30px; color:var(--text-muted); border:1.5px dashed #cbd5e1; border-radius:12px;">No custom event photos uploaded yet. Use the form above to upload your first event album!</div>';
+    return;
+  }
+
+  container.innerHTML = Object.entries(groups).map(([evName, photos]) => `
+    <div style="border:1px solid #e2e8f0; border-radius:12px; padding:16px; background:#fff;">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; padding-bottom:10px; border-bottom:1px solid #f1f5f9;">
+        <div>
+          <strong style="font-size:1.05rem; color:var(--primary-dark);">🎉 ${evName}</strong>
+          <span style="margin-left:8px; font-size:0.78rem; background:#e2e8f0; padding:2px 8px; border-radius:10px; font-weight:700;">${photos.length} photo(s)</span>
+        </div>
+        <button type="button" class="btn btn-danger-sm btn-sm" onclick="deleteGalleryEvent('${evName.replace(/'/g, "\'")}')">🗑️ Delete Event</button>
+      </div>
+      <div style="display:grid; grid-template-columns:repeat(auto-fill, minmax(160px, 1fr)); gap:12px;">
+        ${photos.map(p => `
+          <div style="border:1px solid #e2e8f0; border-radius:8px; overflow:hidden; background:#f8fafc; position:relative;">
+            <img src="${p.dataUrl}" alt="${p.caption}" style="width:100%; height:110px; object-fit:cover; display:block;">
+            <div style="padding:8px; font-size:0.75rem;">
+              <div style="font-weight:700; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;">${p.caption}</div>
+              <div style="color:#64748b; font-size:0.7rem; margin-top:2px;">${p.category} · ${p.date}</div>
+              <button type="button" onclick="deleteGalleryPhoto('${p.id}')" style="margin-top:6px; width:100%; background:#fee2e2; color:#b91c1c; border:none; border-radius:4px; padding:4px; font-size:0.72rem; font-weight:700; cursor:pointer;">🗑️ Remove</button>
+            </div>
+          </div>
+        `).join('')}
+      </div>
+    </div>
+  `).join('');
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  renderErpGalleryManager();
+  const params = new URLSearchParams(window.location.search);
+  if (params.get('tab') === 'gallery' && typeof switchTab === 'function') {
+    setTimeout(() => switchTab('gallery'), 150);
+  }
+});
 </script>
 
 </body>
