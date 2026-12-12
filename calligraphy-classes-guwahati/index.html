@@ -1,11 +1,23 @@
 <!DOCTYPE html>
 <html lang="en" data-theme="light">
 <head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FSJSVWJQ1J"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-FSJSVWJQ1J');
+</script>
+<!-- Google AdSense -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2887274841506101"
+     crossorigin="anonymous"></script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Calligraphy Classes in Guwahati | Handwriting Classes for Kids &amp; Adults | NOHADAYA</title>
-  <meta name="description" content="Top-rated calligraphy classes in Guwahati and handwriting classes for kids &amp; adults at NOHADAYA Studio, Bagharbari. Cursive, Gothic, and brush lettering near Satgaon &amp; Panjabari." />
-  <meta name="keywords" content="calligraphy classes in guwahati, calligraphy classes for kids in guwahati, handwriting classes in guwahati, kids activity classes in guwahati, calligraphy classes in bagharbari, handwriting classes near satgaon" />
+  <title>Calligraphy &amp; Handwriting Classes in Guwahati | NOHADAYA</title>
+  <meta name="description" content="Calligraphy &amp; Handwriting classes in Guwahati for kids, teens, and adults at NOHADAYA – The Mind &amp; Motion Studio, Bagharbari. Cursive, Gothic, and brush lettering. Learn. Move. Create." />
+  <meta name="keywords" content="calligraphy classes Guwahati, calligraphy classes Bagharbari, handwriting classes Guwahati, handwriting improvement classes, handwriting classes for kids, calligraphy classes for children, calligraphy near Satgaon" />
   <meta name="author" content="Tulsipriya Bordoloi" />
   <meta name="robots" content="index, follow" />
 
@@ -107,12 +119,7 @@
         "byDay": ["Wednesday", "Friday", "Saturday", "Sunday"]
       }
     },
-    "offers": {
-      "@type": "Offer",
-      ,
-      ,
-      "category": "Monthly Tuition"
-    }
+    "offers": { "@type": "Offer", "price": "500", "priceCurrency": "INR", "category": "Monthly Tuition", "url": "https://www.nohadaya.com/calligraphy-classes-guwahati/" }
   }
   </script>
 
@@ -123,42 +130,34 @@
     "mainEntity": [
       {
         "@type": "Question",
-        "name": "Can bad handwriting really be fixed with calligraphy training?",
+        "name": "What age can children start?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes! Our foundational curriculum retrains pen grip, finger pressure, wrist posture, letter slant, and spacing. Even students with historically messy or illegible handwriting notice remarkable neatness within 4 to 6 weeks."
+          "text": "Children can start calligraphy from age 7 and above once basic letter formation is established. Teenagers and adults are also welcome."
         }
       },
       {
         "@type": "Question",
-        "name": "What styles of calligraphy are taught at NOHADAYA?",
+        "name": "Is handwriting improvement included?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "We instruct students in elegant English Cursive & Copperplate aesthetics, Gothic / Blackletter calligraphy using chisel-edge nibs, and Modern Brush Pen Lettering for cards and decor."
+          "text": "Yes! Our curriculum includes comprehensive handwriting improvement modules focusing on pen grip, posture, letter sizing, spacing, and speed writing for academic exams."
         }
       },
       {
         "@type": "Question",
-        "name": "Who can join the calligraphy classes?",
+        "name": "Which styles are taught?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Classes are open to children aged 7 and above, teenagers preparing for board exams who need legible speed-writing, college students, and adults passionate about creative artistic lettering."
+          "text": "We teach English Cursive Script, Copperplate basics, Gothic / Blackletter (broad edge), and Modern Brush Pen Lettering."
         }
       },
       {
         "@type": "Question",
-        "name": "Do students receive an official certificate upon completion?",
+        "name": "Do students need their own materials?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes. Upon completing the required coursework levels and portfolio projects, learners receive an official Course Completion Certificate issued under NE Unique Calligraphy."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "What is the fee for calligraphy classes?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Course fee and starter kit details are shared directly on enquiry. A one-time starter tool kit fee of ₹250 includes specialized calligraphy pens, guideline practice sheets, nibs, and a workbook."
+          "text": "No, NOHADAYA provides a complete starter kit upon enrollment containing calligraphy pens, specialized nibs, grid worksheets, ink, and practice workbooks."
         }
       }
     ]
@@ -985,8 +984,257 @@
       }
     }
 
-  </style>
+  
+    /* ═══ NAVIGATION DROPDOWN ARCHITECTURE ═══ */
+    .nav-item-dropdown {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+    }
+    .nav-drop-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      cursor: pointer;
+      color: rgba(255,255,255,.88);
+      font-size: .74rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      transition: color .2s;
+      background: none;
+      border: none;
+      padding: 0;
+      font-family: inherit;
+    }
+    .nav-drop-btn:hover, .nav-item-dropdown:hover > .nav-drop-btn {
+      color: var(--gol);
+    }
+    .nav-drop-arrow {
+      font-size: 0.65rem;
+      transition: transform 0.2s ease;
+    }
+    .nav-item-dropdown:hover .nav-drop-arrow {
+      transform: rotate(180deg);
+    }
+    .nav-dropdown-menu {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      min-width: 210px;
+      background: rgba(18, 43, 32, 0.98);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1.5px solid var(--go);
+      border-radius: 12px;
+      padding: 8px 0;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.45);
+      z-index: 1050;
+      list-style: none;
+      margin: 8px 0 0 0;
+    }
+    .nav-item-dropdown:hover .nav-dropdown-menu,
+    .nav-item-dropdown:focus-within .nav-dropdown-menu {
+      display: block;
+    }
+    .nav-dropdown-menu li {
+      width: 100%;
+      padding: 0;
+    }
+    .nav-dropdown-menu a {
+      display: block !important;
+      padding: 9px 18px !important;
+      font-size: 0.78rem !important;
+      font-weight: 700 !important;
+      color: #FFFFFF !important;
+      text-transform: none !important;
+      letter-spacing: 0.5px !important;
+      transition: background 0.2s ease, color 0.2s ease !important;
+      white-space: nowrap !important;
+    }
+    .nav-dropdown-menu a:hover {
+      background: rgba(201, 168, 76, 0.2) !important;
+      color: var(--gol) !important;
+      padding-left: 22px !important;
+    }
+
+    @media (max-width: 768px) {
+      .nav-item-dropdown {
+        flex-direction: column;
+        width: 100%;
+      }
+      .nav-drop-btn {
+        font-size: 0.92rem;
+        padding: 6px 0;
+      }
+      .nav-dropdown-menu {
+        position: static;
+        display: block;
+        background: rgba(255,255,255,0.06);
+        border: 1px solid rgba(201, 168, 76, 0.3);
+        box-shadow: none;
+        width: 100%;
+        margin: 6px 0 10px 0;
+        border-radius: 8px;
+      }
+      .nav-dropdown-menu a {
+        text-align: center !important;
+        padding: 8px 12px !important;
+        font-size: 0.85rem !important;
+      }
+    }
+
+
+    /* ══════ MOBILE HEADER ACTIONS & PROMINENT FREE TRIAL ══════ */
+    .mobile-header-actions {
+      display: none;
+      align-items: center;
+      gap: 8px;
+    }
+    .mob-btn-wa {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      background: #25D366;
+      color: #FFFFFF !important;
+      font-size: 0.76rem;
+      font-weight: 800;
+      padding: 7px 12px;
+      border-radius: 20px;
+      text-decoration: none;
+      box-shadow: 0 2px 8px rgba(37, 211, 102, 0.35);
+      transition: transform 0.15s ease, filter 0.15s ease;
+      white-space: nowrap;
+    }
+    .mob-btn-wa:active {
+      transform: scale(0.96);
+    }
+    .mob-btn-trial {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      background: linear-gradient(135deg, #FFF0A8 0%, #E2B04A 50%, #C99426 100%);
+      color: #122B20 !important;
+      font-size: 0.78rem;
+      font-weight: 900;
+      padding: 8px 14px;
+      border-radius: 22px;
+      text-decoration: none;
+      border: 1.5px solid #FFF8D6;
+      box-shadow: 0 4px 15px rgba(226, 176, 74, 0.5);
+      transition: transform 0.15s ease, filter 0.15s ease;
+      white-space: nowrap;
+      letter-spacing: 0.3px;
+      text-transform: uppercase;
+    }
+    .mob-btn-trial:active {
+      transform: scale(0.96);
+    }
+    .btn-menu-toggle {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      color: #FFFFFF;
+      font-size: 0.82rem;
+      font-weight: 800;
+      padding: 7px 12px;
+      border-radius: 20px;
+      cursor: pointer;
+      font-family: inherit;
+      white-space: nowrap;
+      transition: background 0.2s ease;
+    }
+    .btn-menu-toggle:hover, .btn-menu-toggle:active {
+      background: rgba(255, 255, 255, 0.25);
+    }
+
+    @media (max-width: 900px) {
+      .mobile-header-actions {
+        display: flex;
+      }
+      .btn-menu-toggle {
+        display: inline-flex;
+      }
+      .hbg {
+        display: none !important;
+      }
+      .nav-right .nav-fb, .nav-right .nav-ig {
+        display: none !important;
+      }
+      .nav-ul {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: rgba(13, 32, 24, 0.98);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        padding: 1.5rem 1.8rem 2rem;
+        gap: 1rem;
+        border-top: 1px solid rgba(226, 176, 74, 0.25);
+        border-bottom: 2px solid var(--go);
+        box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        align-items: center;
+        z-index: 1000;
+      }
+      .nav-ul.open {
+        display: flex !important;
+      }
+      .nav-ul li {
+        width: 100%;
+        justify-content: center;
+      }
+      .nav-ul a {
+        font-size: 0.95rem;
+        padding: 8px 0;
+        width: 100%;
+        text-align: center;
+      }
+      .nav-ul .ncta {
+        width: 100%;
+        max-width: 280px;
+        padding: 12px 20px !important;
+        font-size: 0.92rem !important;
+        border-radius: 25px !important;
+        margin-top: 6px;
+        box-shadow: 0 6px 20px rgba(226, 176, 74, 0.45) !important;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .nl strong {
+        font-size: 1.05rem;
+      }
+      .nl small {
+        display: none;
+      }
+      .mob-btn-wa span.mob-text {
+        display: none;
+      }
+      .mob-btn-wa {
+        padding: 7px 9px;
+      }
+      .mob-btn-trial {
+        padding: 7px 11px;
+        font-size: 0.72rem;
+      }
+      .btn-menu-toggle {
+        padding: 7px 9px;
+        font-size: 0.76rem;
+      }
+    }
+
+</style>
   <link rel="stylesheet" href="../css/chatbot.css" />
+  <meta name="google-site-verification" content="YOUR_GOOGLE_SEARCH_CONSOLE_VERIFICATION_CODE" />
 </head>
 <body>
   <!-- Google Tag Manager (noscript) -->
@@ -995,36 +1243,58 @@
   <!-- End Google Tag Manager (noscript) -->
 
 
-<nav>
+<nav id="nav">
   <div class="nav-in">
     <a href="../" class="nl">
       <img loading="lazy" decoding="async" width="1024" height="1024" src="../images/logo.jpg" alt="NOHADAYA Logo" class="nl-logo" />
-      <div>
-        <strong>NOHADAYA</strong>
-        <small>Mind &amp; Motion Studio</small>
-      </div>
+      <div><strong>NOHADAYA</strong><small>The Mind &amp; Motion Studio</small></div>
     </a>
-    <ul class="nav-ul" id="navMenu">
+
+    <!-- Desktop Navigation Menu -->
+    <ul class="nav-ul" id="nu">
       <li><a href="../">Home</a></li>
-      <li><a href="../yoga-classes-guwahati/">Yoga</a></li>
-      <li><a href="../abacus-classes-guwahati/">Abacus</a></li>
-      <li><a href="#overview" class="active">Calligraphy</a></li>
-      <li><a href="#schedule">Schedule</a></li>
+      <li><a href="../#about">About</a></li>
+      
+      <!-- Programs Dropdown (Yoga | Abacus | Calligraphy) -->
+      <li class="nav-item-dropdown">
+        <a href="../#programs" class="nav-drop-btn">Programs <span class="nav-drop-arrow">▼</span></a>
+        <ul class="nav-dropdown-menu">
+          <li><a href="../yoga-classes-guwahati/">🧘 Yoga</a></li>
+          <li><a href="../abacus-classes-guwahati/">🔢 Abacus</a></li>
+          <li><a href="../calligraphy-classes-guwahati/">✍️ Calligraphy</a></li>
+          <li><a href="../kids-activity-classes-guwahati/">🌟 Kids Activity</a></li>
+          <li><a href="../handwriting-classes-guwahati/">📝 Handwriting</a></li>
+        </ul>
+      </li>
+
+      <li><a href="../#fees-schedule">Fees &amp; Schedule</a></li>
+      <li><a href="../#achievements">Achievements</a></li>
+      <li><a href="../#gallery">Gallery</a></li>
+      <li><a href="../#reviews">Reviews</a></li>
       <li><a href="../blog/index.html">Blog</a></li>
-      <li><a href="#faq">FAQs</a></li>
-      <li><a href="#" onclick="openCalliModal();return false;" class="ncta" style="white-space:nowrap; padding:8px 16px;">Enroll Now</a></li>
+      <li><a href="../#contact">Contact</a></li>
+      <li><a href="#" onclick="openTrialModal();return false;" class="ncta" aria-label="Book Free Trial">✨ Book Free Trial</a></li>
     </ul>
+
+    <!-- Mobile Quick Action Header (☰ Menu | WhatsApp | Book Free Trial) -->
+    <div class="mobile-header-actions">
+      <a href="https://wa.me/917002604856?text=Hi%20NOHADAYA%20Studio%2C%20I%20would%20like%20to%20enquire%20about%20classes" target="_blank" rel="noopener noreferrer" class="mob-btn-wa" aria-label="WhatsApp">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12 0C5.373 0 0 5.373 0 12c0 2.095.542 4.066 1.49 5.782L0 24l6.378-1.459A11.955 11.955 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.944 0-3.77-.528-5.33-1.445L2 21.795l1.283-4.563A9.937 9.937 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+        <span class="mob-text">WhatsApp</span>
+      </a>
+      <a href="#" onclick="openTrialModal();return false;" class="mob-btn-trial" aria-label="Book Free Trial">
+        ✨ Free Trial
+      </a>
+      <button class="btn-menu-toggle" id="hbg" onclick="document.getElementById('nu').classList.toggle('open')" aria-label="Toggle Menu">
+        ☰ Menu
+      </button>
+    </div>
+
     <div class="nav-right">
-      <a href="https://www.facebook.com/share/1MRAeuXqxL/" target="_blank" rel="noopener noreferrer" title="Facebook" style="color:#fff;">
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="white"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
-      </a>
-      <a href="https://www.instagram.com/nohadayastudio" target="_blank" rel="noopener noreferrer" title="Instagram" style="color:#fff;">
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="white"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-      </a>
-      <button class="theme-btn" id="themeBtn" onclick="toggleTheme()" title="Toggle Mode">
+      <!-- Dark/Light Mode Toggle -->
+      <button class="theme-btn" id="themeBtn" onclick="toggleTheme()" title="Toggle Dark/Light Mode" aria-label="Toggle theme">
         <div class="theme-knob" id="themeKnob">☀️</div>
       </button>
-      <button class="hbg" id="hbg" onclick="document.getElementById('navMenu').classList.toggle('open')">☰</button>
     </div>
   </div>
 </nav>
@@ -1036,7 +1306,7 @@
     </div>
     <br/>
     <div class="hero-badge">✍️ Certified NE Unique Calligraphy Center · ISO 9001:2015</div>
-    <h1>Calligraphy &amp; Handwriting Classes in Guwahati</h1>
+    <h1 class="hero-title">Calligraphy &amp; Handwriting Classes in Guwahati</h1>
     <p class="lead" style="font-family:'Dancing Script',cursive;font-size:clamp(1.4rem,2.6vw,1.9rem);color:var(--gol);">"Where Writing Becomes an Art"</p>
     <p class="lead">Transform untidy handwriting into elegant script. Discover top-rated <strong>calligraphy classes in Guwahati</strong> and foundational <strong>handwriting classes in Guwahati</strong> at NOHADAYA Studio, Bagharbari. Designed as inspiring <strong>calligraphy classes for kids in Guwahati</strong> and enriching <strong>kids activity classes in Guwahati</strong> near Satgaon and Panjabari.</p>
     
@@ -1499,6 +1769,58 @@
   <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12 0C5.373 0 0 5.373 0 12c0 2.095.542 4.066 1.49 5.782L0 24l6.378-1.459A11.955 11.955 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.944 0-3.77-.528-5.33-1.445L2 21.795l1.283-4.563A9.937 9.937 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
 </a>
 
+<!-- ════════ INTERNAL RESOURCE LINKS (CALLIGRAPHY HUB) ════════ -->
+<section class="sec" style="background:var(--bg3, #EAECE4);padding:55px 20px;border-top:1px solid var(--border, rgba(0,0,0,0.08));">
+  <div class="wrap" style="max-width:1150px;margin:0 auto;">
+    <div style="text-align:center;margin-bottom:28px;">
+      <span style="font-size:0.78rem;font-weight:800;text-transform:uppercase;color:#7a2d50;letter-spacing:1px;background:#ffe8f0;padding:4px 12px;border-radius:12px;">🔗 Calligraphy Resource Hub</span>
+      <h3 style="font-family:'Playfair Display',serif;font-size:1.6rem;color:var(--gd, #1B4332);margin-top:8px;">Explore Related Pages &amp; Actions</h3>
+    </div>
+    
+    <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(200px, 1fr));gap:16px;">
+      <a href="/gallery/" style="background:var(--card-bg, #fff);padding:16px;border-radius:14px;border:1px solid var(--border, rgba(0,0,0,0.08));text-decoration:none;color:inherit;display:flex;align-items:center;gap:12px;box-shadow:0 4px 15px rgba(0,0,0,0.04);">
+        <span style="font-size:1.6rem;">🖼️</span>
+        <div>
+          <strong style="display:block;font-size:0.92rem;color:var(--gd, #1B4332);">Calligraphy → Gallery</strong>
+          <small style="color:var(--text-mid, #525953);font-size:0.78rem;">Studio &amp; Art Exhibition</small>
+        </div>
+      </a>
+
+      <a href="/gallery/" style="background:var(--card-bg, #fff);padding:16px;border-radius:14px;border:1px solid var(--border, rgba(0,0,0,0.08));text-decoration:none;color:inherit;display:flex;align-items:center;gap:12px;box-shadow:0 4px 15px rgba(0,0,0,0.04);">
+        <span style="font-size:1.6rem;">✍️</span>
+        <div>
+          <strong style="display:block;font-size:0.92rem;color:var(--gd, #1B4332);">Calligraphy → Student Work</strong>
+          <small style="color:var(--text-mid, #525953);font-size:0.78rem;">Penmanship Portfolios</small>
+        </div>
+      </a>
+
+      <a href="/schedule/" style="background:var(--card-bg, #fff);padding:16px;border-radius:14px;border:1px solid var(--border, rgba(0,0,0,0.08));text-decoration:none;color:inherit;display:flex;align-items:center;gap:12px;box-shadow:0 4px 15px rgba(0,0,0,0.04);">
+        <span style="font-size:1.6rem;">📅</span>
+        <div>
+          <strong style="display:block;font-size:0.92rem;color:var(--gd, #1B4332);">Calligraphy → Fees</strong>
+          <small style="color:var(--text-mid, #525953);font-size:0.78rem;">₹500/mo &amp; Timings</small>
+        </div>
+      </a>
+
+      <a href="/reviews/" style="background:var(--card-bg, #fff);padding:16px;border-radius:14px;border:1px solid var(--border, rgba(0,0,0,0.08));text-decoration:none;color:inherit;display:flex;align-items:center;gap:12px;box-shadow:0 4px 15px rgba(0,0,0,0.04);">
+        <span style="font-size:1.6rem;">⭐</span>
+        <div>
+          <strong style="display:block;font-size:0.92rem;color:var(--gd, #1B4332);">Calligraphy → Reviews</strong>
+          <small style="color:var(--text-mid, #525953);font-size:0.78rem;">Handwriting Results</small>
+        </div>
+      </a>
+
+      <a href="/?trial=open#trial" style="background:linear-gradient(135deg, rgba(212,175,55,0.12), rgba(201,138,34,0.2));padding:16px;border-radius:14px;border:1.5px solid var(--gol, #D4AF37);text-decoration:none;color:inherit;display:flex;align-items:center;gap:12px;box-shadow:0 4px 15px rgba(0,0,0,0.04);">
+        <span style="font-size:1.6rem;">✨</span>
+        <div>
+          <strong style="display:block;font-size:0.92rem;color:var(--gd, #1B4332);">Calligraphy → Free Trial</strong>
+          <small style="color:var(--text-mid, #525953);font-size:0.78rem;">Grip &amp; Script Check</small>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
 <footer>
   <div class="foot-grid">
     <div class="foot-col">
@@ -1763,5 +2085,6 @@ Primary Focus: ${goal}`);
     })();
   </script>
 
+  <script src="../js/tracker.js" defer></script>
 </body>
 </html>

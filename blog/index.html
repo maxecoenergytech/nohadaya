@@ -1,9 +1,22 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FSJSVWJQ1J"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-FSJSVWJQ1J');
+</script>
+<!-- Google AdSense -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2887274841506101"
+     crossorigin="anonymous"></script>
+  <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests" />
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>NOHADAYA Blog & Learning Journal | Yoga, Abacus & Calligraphy in Guwahati</title>
+  <title>NOHADAYA Blog | Learning, Motion &amp; Wellness in Guwahati | The Mind &amp; Motion Studio</title>
   <meta name="description" content="Read expert guides on child cognitive development, mental math abacus speed, handwriting improvement, and mindful yoga practices from NOHADAYA Studio, Bagharbari, Guwahati.">
   <meta name="keywords" content="abacus classes in guwahati, calligraphy classes bagharbari, yoga classes near me guwahati, handwriting improvement panjabari, kids brain development satgaon">
   <link rel="canonical" href="https://www.nohadaya.com/blog/">
@@ -908,7 +921,255 @@
       }
     }
 
-  </style>
+  
+    /* ═══ NAVIGATION DROPDOWN ARCHITECTURE ═══ */
+    .nav-item-dropdown {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+    }
+    .nav-drop-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      cursor: pointer;
+      color: rgba(255,255,255,.88);
+      font-size: .74rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      transition: color .2s;
+      background: none;
+      border: none;
+      padding: 0;
+      font-family: inherit;
+    }
+    .nav-drop-btn:hover, .nav-item-dropdown:hover > .nav-drop-btn {
+      color: var(--gol);
+    }
+    .nav-drop-arrow {
+      font-size: 0.65rem;
+      transition: transform 0.2s ease;
+    }
+    .nav-item-dropdown:hover .nav-drop-arrow {
+      transform: rotate(180deg);
+    }
+    .nav-dropdown-menu {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      min-width: 210px;
+      background: rgba(18, 43, 32, 0.98);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1.5px solid var(--go);
+      border-radius: 12px;
+      padding: 8px 0;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.45);
+      z-index: 1050;
+      list-style: none;
+      margin: 8px 0 0 0;
+    }
+    .nav-item-dropdown:hover .nav-dropdown-menu,
+    .nav-item-dropdown:focus-within .nav-dropdown-menu {
+      display: block;
+    }
+    .nav-dropdown-menu li {
+      width: 100%;
+      padding: 0;
+    }
+    .nav-dropdown-menu a {
+      display: block !important;
+      padding: 9px 18px !important;
+      font-size: 0.78rem !important;
+      font-weight: 700 !important;
+      color: #FFFFFF !important;
+      text-transform: none !important;
+      letter-spacing: 0.5px !important;
+      transition: background 0.2s ease, color 0.2s ease !important;
+      white-space: nowrap !important;
+    }
+    .nav-dropdown-menu a:hover {
+      background: rgba(201, 168, 76, 0.2) !important;
+      color: var(--gol) !important;
+      padding-left: 22px !important;
+    }
+
+    @media (max-width: 768px) {
+      .nav-item-dropdown {
+        flex-direction: column;
+        width: 100%;
+      }
+      .nav-drop-btn {
+        font-size: 0.92rem;
+        padding: 6px 0;
+      }
+      .nav-dropdown-menu {
+        position: static;
+        display: block;
+        background: rgba(255,255,255,0.06);
+        border: 1px solid rgba(201, 168, 76, 0.3);
+        box-shadow: none;
+        width: 100%;
+        margin: 6px 0 10px 0;
+        border-radius: 8px;
+      }
+      .nav-dropdown-menu a {
+        text-align: center !important;
+        padding: 8px 12px !important;
+        font-size: 0.85rem !important;
+      }
+    }
+
+
+    /* ══════ MOBILE HEADER ACTIONS & PROMINENT FREE TRIAL ══════ */
+    .mobile-header-actions {
+      display: none;
+      align-items: center;
+      gap: 8px;
+    }
+    .mob-btn-wa {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      background: #25D366;
+      color: #FFFFFF !important;
+      font-size: 0.76rem;
+      font-weight: 800;
+      padding: 7px 12px;
+      border-radius: 20px;
+      text-decoration: none;
+      box-shadow: 0 2px 8px rgba(37, 211, 102, 0.35);
+      transition: transform 0.15s ease, filter 0.15s ease;
+      white-space: nowrap;
+    }
+    .mob-btn-wa:active {
+      transform: scale(0.96);
+    }
+    .mob-btn-trial {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      background: linear-gradient(135deg, #FFF0A8 0%, #E2B04A 50%, #C99426 100%);
+      color: #122B20 !important;
+      font-size: 0.78rem;
+      font-weight: 900;
+      padding: 8px 14px;
+      border-radius: 22px;
+      text-decoration: none;
+      border: 1.5px solid #FFF8D6;
+      box-shadow: 0 4px 15px rgba(226, 176, 74, 0.5);
+      transition: transform 0.15s ease, filter 0.15s ease;
+      white-space: nowrap;
+      letter-spacing: 0.3px;
+      text-transform: uppercase;
+    }
+    .mob-btn-trial:active {
+      transform: scale(0.96);
+    }
+    .btn-menu-toggle {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      color: #FFFFFF;
+      font-size: 0.82rem;
+      font-weight: 800;
+      padding: 7px 12px;
+      border-radius: 20px;
+      cursor: pointer;
+      font-family: inherit;
+      white-space: nowrap;
+      transition: background 0.2s ease;
+    }
+    .btn-menu-toggle:hover, .btn-menu-toggle:active {
+      background: rgba(255, 255, 255, 0.25);
+    }
+
+    @media (max-width: 900px) {
+      .mobile-header-actions {
+        display: flex;
+      }
+      .btn-menu-toggle {
+        display: inline-flex;
+      }
+      .hbg {
+        display: none !important;
+      }
+      .nav-right .nav-fb, .nav-right .nav-ig {
+        display: none !important;
+      }
+      .nav-ul {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: rgba(13, 32, 24, 0.98);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        padding: 1.5rem 1.8rem 2rem;
+        gap: 1rem;
+        border-top: 1px solid rgba(226, 176, 74, 0.25);
+        border-bottom: 2px solid var(--go);
+        box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        align-items: center;
+        z-index: 1000;
+      }
+      .nav-ul.open {
+        display: flex !important;
+      }
+      .nav-ul li {
+        width: 100%;
+        justify-content: center;
+      }
+      .nav-ul a {
+        font-size: 0.95rem;
+        padding: 8px 0;
+        width: 100%;
+        text-align: center;
+      }
+      .nav-ul .ncta {
+        width: 100%;
+        max-width: 280px;
+        padding: 12px 20px !important;
+        font-size: 0.92rem !important;
+        border-radius: 25px !important;
+        margin-top: 6px;
+        box-shadow: 0 6px 20px rgba(226, 176, 74, 0.45) !important;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .nl strong {
+        font-size: 1.05rem;
+      }
+      .nl small {
+        display: none;
+      }
+      .mob-btn-wa span.mob-text {
+        display: none;
+      }
+      .mob-btn-wa {
+        padding: 7px 9px;
+      }
+      .mob-btn-trial {
+        padding: 7px 11px;
+        font-size: 0.72rem;
+      }
+      .btn-menu-toggle {
+        padding: 7px 9px;
+        font-size: 0.76rem;
+      }
+    }
+
+</style>
 
   <!-- Structured Data: Blog & BlogPosting Schema -->
   <script type="application/ld+json">
@@ -1125,6 +1386,12 @@
     });
 
   </script>
+  <meta name="google-site-verification" content="YOUR_GOOGLE_SEARCH_CONSOLE_VERIFICATION_CODE" />
+  <!-- Twitter Card Metadata -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="NOHADAYA Blog | Learning, Motion &amp; Wellness in Guwahati | The Mind &amp; Motion Studio" />
+  <meta name="twitter:description" content="Read expert guides on child cognitive development, mental math abacus speed, handwriting improvement, and mindful yoga practices from NOHADAYA Studio, Bagharbari, Guwahati." />
+  <meta name="twitter:image" content="https://www.nohadaya.com/images/studio_interior.jpg" />
 </head>
 <body>
 
@@ -1134,24 +1401,24 @@
       <a href="../index.html" class="logo-group">
         <div class="logo-badge">N</div>
         <div class="logo-text">
-          <h1>NOHADAYA</h1>
-          <span>Mind & Motion Studio</span>
+          <span style="font-family:'Playfair Display',serif; font-size:1.25rem; color:var(--primary); font-weight:700; letter-spacing:1px; display:block;">NOHADAYA</span>
+          <span>The Mind &amp; Motion Studio</span>
         </div>
       </a>
       <ul class="nav-links">
         <li><a href="../index.html">Home</a></li>
-        <li><a href="../index.html#about">About</a></li>
+        <li><a href="../about/">About</a></li>
         <li><a href="../yoga-classes-guwahati/">Yoga</a></li>
         <li><a href="../abacus-classes-guwahati/">Abacus</a></li>
         <li><a href="../calligraphy-classes-guwahati/">Calligraphy</a></li>
-                <li><a href="index.html" class="active">Blog</a></li>
-        <li><a href="../index.html#contact">Contact</a></li>
+        <li><a href="index.html" class="active">Blog</a></li>
+        <li><a href="../contact/">Contact</a></li>
       </ul>
       <div class="nav-actions">
         <a href="https://wa.me/917002604856?text=Hi%20NOHADAYA,%20I%20would%20like%20to%20inquire%20about%20your%20classes." target="_blank" class="btn-sm-wa" rel="noopener">
           WhatsApp
         </a>
-        <a href="../index.html#contact" class="btn-sm-trial">Book Free Trial</a>
+        <a href="../?trial=open#trial" class="btn-sm-trial">Book Free Trial</a>
       </div>
     </div>
   </header>
@@ -1160,99 +1427,212 @@
   <section class="blog-hero">
     <div class="hero-content">
       <span class="hero-tag">Learning Journal & Articles</span>
-      <h1>Insights on Mind, Motion & Mastery</h1>
+      <h1>Insights on Mind, Motion &amp; Mastery in Guwahati</h1>
       <p>Practical parenting advice, cognitive growth strategies, and holistic wellness guides from certified instructors in Bagharbari, Guwahati.</p>
     </div>
   </section>
 
   <!-- Category Filters -->
-  <div class="filter-wrapper">
-    <div class="filter-pills">
-      <button class="filter-btn active" data-filter="all">All Articles</button>
-      <button class="filter-btn" data-filter="abacus">🧮 Abacus & Mental Math</button>
-      <button class="filter-btn" data-filter="calligraphy">✍️ Handwriting & Calligraphy</button>
-      <button class="filter-btn" data-filter="yoga">🧘 Yoga & Wellness</button>
-      <button class="filter-btn" data-filter="holistic">🌟 Child Development</button>
+      <div class="filter-wrapper">
+      <div class="filter-pills" role="tablist">
+        <button class="filter-btn active" data-category="all" onclick="filterArticles('all')">All Articles</button>
+        <button class="filter-btn" data-category="yoga" onclick="filterArticles('yoga')">🧘 Yoga</button>
+        <button class="filter-btn" data-category="abacus" onclick="filterArticles('abacus')">🔢 Abacus</button>
+        <button class="filter-btn" data-category="calligraphy" onclick="filterArticles('calligraphy')">✍️ Calligraphy</button>
+        <button class="filter-btn" data-category="kids-learning" onclick="filterArticles('kids-learning')">🎒 Kids Learning</button>
+        <button class="filter-btn" data-category="parenting" onclick="filterArticles('parenting')">👨‍👩‍👧 Parenting &amp; Education</button>
+        <button class="filter-btn" data-category="activities" onclick="filterArticles('activities')">🏆 NOHADAYA Activities</button>
+        <button class="filter-btn" data-category="local-guides" onclick="filterArticles('local-guides')">📍 Local Guides</button>
+        <button class="filter-btn" data-category="gear" onclick="filterArticles('gear')">🛍️ Student Kits &amp; Tools</button>
+      </div>
     </div>
-  </div>
 
-  <!-- Main Articles Grid -->
+    <!-- Main Articles Grid -->
   <main class="blog-container">
     <div class="articles-grid" id="articlesGrid">
 
-      <!-- Article 1: Abacus -->
-      <article class="blog-card" data-category="abacus">
-        <div class="card-header-bar"></div>
-        <div class="card-body">
-          <span class="card-category cat-abacus">Abacus Mental Arithmetic</span>
-          <h2 class="card-title">Why Abacus Mental Arithmetic Gives Guwahati Children an Unfair Advantage in School</h2>
-          <p class="card-excerpt">Discover how 15 minutes of daily abacus training activates whole-brain thinking, photographic memory, and removes mathematics phobia for students aged 5–14 in Bagharbari and Satgaon.</p>
-          <div class="card-meta">
-            <div class="card-author">
-              <div class="author-icon">N</div>
-              <span>Abacus Faculty</span>
-            </div>
-            <span>5 min read • March 2026</span>
-          </div>
-          <button class="btn-read-more" onclick="openArticleModal(0)">Read Full Article &rarr;</button>
-        </div>
-      </article>
-
-      <!-- Article 2: Calligraphy -->
-      <article class="blog-card" data-category="calligraphy">
-        <div class="card-header-bar"></div>
-        <div class="card-body">
-          <span class="card-category cat-calligraphy">Calligraphy & Handwriting</span>
-          <h2 class="card-title">The Lost Art of Legible Handwriting: How Calligraphy Transforms Exam Scores and Focus</h2>
-          <p class="card-excerpt">Poor handwriting costs students up to 15% in school board examinations. Learn how structured pencil grip, motor control, and cursive calligraphy rebuild academic confidence.</p>
-          <div class="card-meta">
-            <div class="card-author">
-              <div class="author-icon">N</div>
-              <span>Handwriting Specialist</span>
-            </div>
-            <span>4 min read • March 2026</span>
-          </div>
-          <button class="btn-read-more" onclick="openArticleModal(1)">Read Full Article &rarr;</button>
-        </div>
-      </article>
-
-      <!-- Article 3: Yoga -->
+      <!-- Article 1: Yoga (Keywords: yoga classes in Guwahati, yoga for beginners, yoga classes Bagharbari, morning yoga, evening yoga, yoga for children, yoga for adults, yoga and flexibility, yoga breathing exercises) -->
       <article class="blog-card" data-category="yoga">
-        <div class="card-header-bar"></div>
+        <div class="card-header-bar" style="background:linear-gradient(90deg, #1B4332, #D4AF37);"></div>
         <div class="card-body">
-          <span class="card-category cat-yoga">Yoga & Holistic Health</span>
-          <h2 class="card-title">Morning Yoga for Busy Urbanites: Cultivating Vitality & Inner Calm in Bagharbari</h2>
-          <p class="card-excerpt">Combating posture fatigue, work stress, and desk slump with morning and evening Hatha yoga, pranayama, and mindful breathwork at NOHADAYA Guwahati.</p>
+          <span class="card-category" style="background:#E8F5E9;color:#1B4332;">🧘 Yoga &amp; Wellness</span>
+          <h2 class="card-title">Yoga Classes in Guwahati: A Complete Guide for Beginners, Children &amp; Adults</h2>
+          <p class="card-excerpt">Discover how daily morning yoga and evening yoga classes in Bagharbari improve flexibility, relieve back pain, and build mindfulness through structured yoga breathing exercises.</p>
           <div class="card-meta">
             <div class="card-author">
-              <div class="author-icon">N</div>
-              <span>Yoga Master</span>
+              <div class="author-icon">R</div>
+              <span>Rubi Barman • Yoga Instructor</span>
             </div>
-            <span>6 min read • March 2026</span>
+            <span>6 min read</span>
           </div>
-          <button class="btn-read-more" onclick="openArticleModal(2)">Read Full Article &rarr;</button>
+          <button class="btn-read-more" onclick="openArticleModal(0)">Read Full Guide &rarr;</button>
         </div>
       </article>
 
-      <!-- Article 4: Holistic Child Development -->
-      <article class="blog-card" data-category="holistic">
-        <div class="card-header-bar"></div>
+      <!-- Article 2: Abacus (Keywords: abacus classes Guwahati, abacus for kids, mental maths, abacus benefits, abacus age, abacus learning, abacus competition, mental calculation) -->
+      <article class="blog-card" data-category="abacus">
+        <div class="card-header-bar" style="background:linear-gradient(90deg, #1a2a4a, #93c5fd);"></div>
         <div class="card-body">
-          <span class="card-category cat-holistic">Child Brain Development</span>
-          <h2 class="card-title">Why Holistic Cognitive & Physical Training is Essential for 21st-Century Kids in Guwahati</h2>
-          <p class="card-excerpt">Balancing screen time with physical motion and mental arithmetic: how small-batch mentoring in Bagharbari nurtures focused, confident, and resilient young minds.</p>
+          <span class="card-category" style="background:#e8eeff;color:#1a2a6a;">🔢 Abacus Mental Math</span>
+          <h2 class="card-title">Abacus Classes for Kids in Guwahati: Unlocking Speed Mental Maths &amp; Memory</h2>
+          <p class="card-excerpt">Understand the proven abacus benefits for kids aged 5–14. Learn how tactile abacus learning builds lightning mental calculation speed and championship confidence.</p>
           <div class="card-meta">
             <div class="card-author">
               <div class="author-icon">N</div>
-              <span>Academic Director</span>
+              <span>Mrs. Noor Nahar Begum</span>
             </div>
-            <span>5 min read • March 2026</span>
+            <span>7 min read</span>
           </div>
-          <button class="btn-read-more" onclick="openArticleModal(3)">Read Full Article &rarr;</button>
+          <button class="btn-read-more" onclick="openArticleModal(1)">Read Full Guide &rarr;</button>
+        </div>
+      </article>
+
+      <!-- Article 3: Calligraphy (Keywords: calligraphy classes Guwahati, handwriting improvement, handwriting classes, cursive writing, calligraphy for children, handwriting practice, lettering, creative handwriting) -->
+      <article class="blog-card" data-category="calligraphy">
+        <div class="card-header-bar" style="background:linear-gradient(90deg, #3a1a2a, #fbcfe8);"></div>
+        <div class="card-body">
+          <span class="card-category" style="background:#ffe8f0;color:#7a2d50;">✍️ Calligraphy &amp; Penmanship</span>
+          <h2 class="card-title">Calligraphy &amp; Handwriting Classes in Guwahati: Improving Penmanship &amp; Cursive Writing</h2>
+          <p class="card-excerpt">Why handwriting improvement remains crucial for exam scoring. Learn how correct pencil grip, regular handwriting practice, and creative lettering transform student confidence.</p>
+          <div class="card-meta">
+            <div class="card-author">
+              <div class="author-icon">N</div>
+              <span>Mrs. Noor Nahar Begum</span>
+            </div>
+            <span>5 min read</span>
+          </div>
+          <button class="btn-read-more" onclick="openArticleModal(2)">Read Full Guide &rarr;</button>
+        </div>
+      </article>
+
+      <!-- Article 4: Kids Learning (Keywords: kids activity classes Guwahati, cognitive development, speed calculation, fine-motor coordination) -->
+      <article class="blog-card" data-category="kids-learning">
+        <div class="card-header-bar" style="background:linear-gradient(90deg, #0369a1, #bae6fd);"></div>
+        <div class="card-body">
+          <span class="card-category" style="background:#e0f2fe;color:#0369a1;">🎒 Kids Learning</span>
+          <h2 class="card-title">Foundational Kids Activity Classes in Guwahati: Bridging Brain &amp; Motor Skills</h2>
+          <p class="card-excerpt">How combining speed mental maths with creative handwriting cultivates balanced brain development, attention stamina, and cognitive growth in early childhood.</p>
+          <div class="card-meta">
+            <div class="card-author">
+              <div class="author-icon">N</div>
+              <span>NOHADAYA Faculty</span>
+            </div>
+            <span>5 min read</span>
+          </div>
+          <button class="btn-read-more" onclick="openArticleModal(3)">Read Full Guide &rarr;</button>
+        </div>
+      </article>
+
+      <!-- Article 5: Parenting & Education (Keywords: reducing screen time, school exam readiness, building focus in children, habit formation) -->
+      <article class="blog-card" data-category="parenting">
+        <div class="card-header-bar" style="background:linear-gradient(90deg, #7c2d12, #fed7aa);"></div>
+        <div class="card-body">
+          <span class="card-category" style="background:#ffedd5;color:#9a3412;">👨‍👩‍👧 Parenting &amp; Education</span>
+          <h2 class="card-title">Parenting Guide: Replacing Screen Addiction with Structured Learning Hobbies</h2>
+          <p class="card-excerpt">Actionable methods for Guwahati parents to reduce digital screen fatigue and build healthy daily focus through structured after-school activities and mindful habit formation.</p>
+          <div class="card-meta">
+            <div class="card-author">
+              <div class="author-icon">N</div>
+              <span>Studio Director</span>
+            </div>
+            <span>6 min read</span>
+          </div>
+          <button class="btn-read-more" onclick="openArticleModal(4)">Read Full Guide &rarr;</button>
+        </div>
+      </article>
+
+      <!-- Article 6: NOHADAYA Activities (Keywords: abacus competition, annual award ceremonies, live yoga workshops, calligraphy exhibitions) -->
+      <article class="blog-card" data-category="activities">
+        <div class="card-header-bar" style="background:linear-gradient(90deg, #5b21b6, #ddd6fe);"></div>
+        <div class="card-body">
+          <span class="card-category" style="background:#ede9fe;color:#5b21b6;">🏆 NOHADAYA Activities</span>
+          <h2 class="card-title">Inside NOHADAYA: District Abacus Competitions, Yoga Workshops &amp; Exhibitions</h2>
+          <p class="card-excerpt">Celebrating student achievements in regional championships, certificate distributions, International Yoga Day events, and creative handwriting showcases in Bagharbari.</p>
+          <div class="card-meta">
+            <div class="card-author">
+              <div class="author-icon">N</div>
+              <span>Editorial Desk</span>
+            </div>
+            <span>4 min read</span>
+          </div>
+          <button class="btn-read-more" onclick="openArticleModal(5)">Read Full Guide &rarr;</button>
+        </div>
+      </article>
+
+      <!-- Article 7: Local Guides (Keywords: kids activity classes Guwahati, kids classes Bagharbari, after-school activities Guwahati, learning classes near Satgaon, children's activities near Panjabari) -->
+      <article class="blog-card" data-category="local-guides">
+        <div class="card-header-bar" style="background:linear-gradient(90deg, #15803d, #bbf7d0);"></div>
+        <div class="card-body">
+          <span class="card-category" style="background:#dcfce7;color:#15803d;">📍 Local Guides</span>
+          <h2 class="card-title">Guide to Children's After-School Activity Classes Near Satgaon &amp; Panjabari</h2>
+          <p class="card-excerpt">A complete neighborhood directory for families in Satgaon, Panjabari, Six Mile, and Bagharbari searching for verified, high-quality after-school classes for kids.</p>
+          <div class="card-meta">
+            <div class="card-author">
+              <div class="author-icon">N</div>
+              <span>Community Desk</span>
+            </div>
+            <span>6 min read</span>
+          </div>
+          <button class="btn-read-more" onclick="openArticleModal(6)">Read Full Guide &rarr;</button>
         </div>
       </article>
 
     </div>
+  
+      <!-- Article 8: Top 5 Japanese Sorobans for Children in 2026 (Affiliate Guide: tag=nohadaya-21) -->
+      <article class="blog-card" data-category="abacus gear">
+        <div class="card-header-bar" style="background:linear-gradient(90deg, #1a2a4a, #f59e0b);"></div>
+        <div class="card-body">
+          <span class="card-category" style="background:#fef3c7;color:#92400e;">🔢 Abacus Gear &amp; Reviews</span>
+          <h2 class="card-title">Top 5 Japanese Sorobans for Children in 2026: Parent's Buying Guide</h2>
+          <p class="card-excerpt">Comprehensive review of 17-digit Japanese Soroban abacus frames, reset button mechanisms, and flashcard practice workbooks for home speed math.</p>
+          <div class="card-meta">
+            <div class="card-author">
+              <div class="author-icon">N</div>
+              <span>Mrs. Noor Nahar Begum</span>
+            </div>
+            <span>6 min read</span>
+          </div>
+          <button class="btn-read-more" onclick="openArticleModal(7)">Read Review &amp; View Kits &rarr;</button>
+        </div>
+      </article>
+
+      <!-- Article 9: Best Calligraphy Starter Pens Under ₹500 (Affiliate Guide: tag=nohadaya-21) -->
+      <article class="blog-card" data-category="calligraphy gear">
+        <div class="card-header-bar" style="background:linear-gradient(90deg, #7a2d50, #f472b6);"></div>
+        <div class="card-body">
+          <span class="card-category" style="background:#fce7f3;color:#831843;">✍️ Calligraphy &amp; Penmanship Gear</span>
+          <h2 class="card-title">Best Calligraphy Starter Pens &amp; Practice Kits Under ₹500 in 2026</h2>
+          <p class="card-excerpt">Top chisel nibs, dual brush pens, ergonomic tripod grip correctors, and guideline pads tested to improve cursive handwriting and artistic lettering.</p>
+          <div class="card-meta">
+            <div class="card-author">
+              <div class="author-icon">N</div>
+              <span>Mrs. Noor Nahar Begum</span>
+            </div>
+            <span>5 min read</span>
+          </div>
+          <button class="btn-read-more" onclick="openArticleModal(8)">Read Review &amp; View Pens &rarr;</button>
+        </div>
+      </article>
+
+      <!-- Article 10: How to Pick the Best Yoga Mat for Joint Pain (Affiliate Guide: tag=nohadaya-21) -->
+      <article class="blog-card" data-category="yoga gear">
+        <div class="card-header-bar" style="background:linear-gradient(90deg, #1B4332, #10b981);"></div>
+        <div class="card-body">
+          <span class="card-category" style="background:#d1fae5;color:#065f46;">🧘 Yoga &amp; Wellness Equipment</span>
+          <h2 class="card-title">How to Pick the Best Yoga Mat for Joint Pain &amp; Spine Support in 2026</h2>
+          <p class="card-excerpt">Instructor guide on choosing high-density 6mm–8mm TPE eco yoga mats with alignment lines, cork blocks, and stretch straps for knee and back protection.</p>
+          <div class="card-meta">
+            <div class="card-author">
+              <div class="author-icon">R</div>
+              <span>Rubi Barman • Yoga Instructor</span>
+            </div>
+            <span>6 min read</span>
+          </div>
+          <button class="btn-read-more" onclick="openArticleModal(9)">Read Guide &amp; View Mats &rarr;</button>
+        </div>
+      </article>
+
   </main>
 
   <!-- Local Studio Footprint Banner -->
@@ -1264,24 +1644,32 @@
 
   <!-- Footer -->
   <footer>
-    <div class="footer-inner">
-      <div class="footer-col" style="max-width: 320px;">
-        <h4>NOHADAYA Mind & Motion</h4>
-        <p>ISO 9001:2015 certified learning studio offering structured programs in Yoga, Abacus Mental Math, and Calligraphy in Bagharbari, Guwahati.</p>
+    <div class="footer-inner" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:30px; max-width:1160px; margin:0 auto; padding:0 20px; text-align:left;">
+      <div class="footer-col">
+        <h4 style="font-family:'Playfair Display',serif; color:var(--gold-light); font-size:1.2rem; margin-bottom:8px;">NOHADAYA</h4>
+        <p style="font-size:0.9rem; font-weight:700; color:var(--gold-light); margin-bottom:6px;">The Mind &amp; Motion Studio</p>
+        <p style="margin-bottom:12px; color:rgba(255,255,255,0.75);">Yoga | Abacus | Calligraphy</p>
+        <p style="font-size:.82rem; color:rgba(255,255,255,0.5);">A Unit of Mind Castle Mercantile<br/>(ISO 9001:2015 Certified · Cert No: MCM-QMS-2023-0984)</p>
       </div>
       <div class="footer-col">
-        <h4>Explore Programs</h4>
-        <p><a href="../yoga-classes-guwahati/">Yoga & Meditation (Guwahati)</a></p>
-        <p><a href="../abacus-classes-guwahati/">Abacus Mental Math (Ages 5–14)</a></p>
-        <p><a href="../calligraphy-classes-guwahati/">Calligraphy & Handwriting</a></p>
-        <p><a href="../index.html#fees">Transparent Fee Schedule</a></p>
+        <h4 style="font-family:'Playfair Display',serif; color:var(--gold-light); margin-bottom:12px; font-size:1.05rem;">Quick Links</h4>
+        <p><a href="../">Home</a></p>
+        <p><a href="../about/">About</a></p>
+        <p><a href="../#programs">Programs</a></p>
+        <p><a href="../schedule/">Fees</a></p>
+        <p><a href="../#achievements">Achievements</a></p>
+        <p><a href="../gallery/">Gallery</a></p>
+        <p><a href="../reviews/">Reviews</a></p>
+        <p><a href="index.html">Blog</a></p>
+        <p><a href="student-kits-recommended-tools/">Student Kits &amp; Tools</a></p>
+        <p><a href="../contact/">Contact</a></p>
       </div>
       <div class="footer-col">
-        <h4>Quick Links</h4>
-        <p><a href="../index.html">Main Website</a></p>
-        <p><a href="index.html">Blog &amp; Articles</a></p>
-        <p><a href="../index.html#faq">Frequently Asked Questions</a></p>
-        <p><a href="../index.html#contact">Studio Location & Contact</a></p>
+        <h4 style="font-family:'Playfair Display',serif; color:var(--gold-light); margin-bottom:12px; font-size:1.05rem;">Programs</h4>
+        <p><a href="../yoga-classes-guwahati/">Yoga</a></p>
+        <p><a href="../abacus-classes-guwahati/">Abacus</a></p>
+        <p><a href="../calligraphy-classes-guwahati/">Calligraphy</a></p>
+        <p><a href="../handwriting-classes-guwahati/">Handwriting</a></p>
       </div>
       <div class="footer-col">
         <h4>Contact Direct</h4>
@@ -1291,8 +1679,8 @@
         <p>📍 Bagharbari, Guwahati, Assam 781037</p>
       </div>
     </div>
-    <div class="footer-copy">
-      <p>&copy; 2026 NOHADAYA Mind & Motion Studio. All rights reserved. Designed for excellence in Bagharbari, Guwahati. <a href="../erp/" style="color:inherit; text-decoration:none; opacity:0.25; font-size:0.75rem;" title="Back Office">Back Office</a></p>
+    <div class="footer-copy" style="max-width:1160px; margin:30px auto 0; padding-top:16px; border-top:1px solid rgba(255,255,255,0.1); text-align:center; font-size:0.78rem; color:#A0AEC0;">
+      <p>&copy; 2026 NOHADAYA – The Mind &amp; Motion Studio. All rights reserved. | Guwahati, Assam</p>
     </div>
   </footer>
 
@@ -1323,133 +1711,348 @@
   <script>
     const ARTICLES = [
       {
-        title: "Why Abacus Mental Arithmetic Gives Guwahati Children an Unfair Advantage in School",
-        category: "Abacus Mental Arithmetic",
-        author: "Abacus Faculty, NOHADAYA",
-        date: "March 1, 2026",
-        readTime: "5 min read",
-        content: `
-          <p>In modern elementary education across Guwahati, parents frequently encounter a common obstacle: children developing early mathematical anxiety. When numbers feel abstract and intimidating, young learners lose confidence, relying on rote memorization or finger counting.</p>
-          
-          <h3>The Brain Science Behind the Soroban Abacus</h3>
-          <p>The Japanese Soroban abacus taught at <strong>NOHADAYA Mind & Motion Studio</strong> in Bagharbari transforms numerical calculation into a tangible, tactile experience. Instead of struggling with abstract digits on paper, a child physically manipulates beads on columns representing units, tens, and hundreds.</p>
-          
-          <p>Over several months of structured practice:</p>
-          <ul>
-            <li><strong>Left Brain Activation</strong>: The left hemisphere processes numerical logic, operational sequence, and arithmetic principles.</li>
-            <li><strong>Right Brain Activation</strong>: The right hemisphere forms a vivid visual image of the abacus beads. Children begin calculating mentally without touching the physical tool—a phenomenon known as <em>Anzan</em> (mental arithmetic).</li>
-            <li><strong>Photographic Memory & Speed</strong>: Children can compute multi-digit additions and multiplications faster than an adult with a pocket calculator.</li>
-          </ul>
-
-          <h3>Why Bagharbari and Satgaon Parents Choose NOHADAYA</h3>
-          <p>Unlike commercial franchise centers with crowded rooms, NOHADAYA caps its classes at <strong>8 to 10 children</strong> per batch. In partnership with <strong>NE Green Abacus</strong>, students progress through an 8-level internationally benchmarked syllabus with personalized pacing.</p>
-          
-          <p>Whether your child is preparing for competitive scholarship exams or simply needs to overcome math hesitation, early mental math training builds laser focus, discipline, and lifelong academic confidence.</p>
-        `
-      },
-      {
-        title: "The Lost Art of Legible Handwriting: How Calligraphy Transforms Exam Scores and Focus",
-        category: "Calligraphy & Handwriting",
-        author: "Handwriting Specialist, NOHADAYA",
-        date: "March 3, 2026",
-        readTime: "4 min read",
-        content: `
-          <p>In our hyper-digital age of smartphones, tablets, and computer keyboards, fine motor handwriting skills among school students are rapidly deteriorating. Educational researchers and board examiners report that up to <strong>15% of examination marks</strong> are lost due to poor legibility, rushed letterforms, and inconsistent pen pressure.</p>
-
-          <h3>Beyond Aesthetics: Why Handwriting Quality Matters</h3>
-          <p>Handwriting is not merely decorative; it is deeply connected to neuro-muscular coordination and cognitive processing:</p>
-          <ul>
-            <li><strong>Speed Under Exam Pressure</strong>: When a student struggles with improper grip, their hand cramps within 20 minutes of writing an examination essay.</li>
-            <li><strong>Examiner Perception</strong>: Neat, rhythmic cursive or print script immediately establishes clarity, allowing examiners to read points effortlessly.</li>
-            <li><strong>Mindfulness & Patience</strong>: Practicing deliberate calligraphy strokes acts as a calming meditative anchor, teaching children and adults alike how to slow down and execute with precision.</li>
-          </ul>
-
-          <h3>The NOHADAYA Calligraphy & Handwriting Program</h3>
-          <p>At NOHADAYA Studio in Bagharbari, Guwahati, our curriculum covers both corrective handwriting for school examinations and artistic calligraphy (Cursive, Print Script, and Gothic styles). Open to students aged 6 and above as well as adults, each participant receives specialized ergonomic grip correction, stroke rhythm guides, and certification upon completion.</p>
-        `
-      },
-      {
-        title: "Morning Yoga for Busy Urbanites: Cultivating Vitality & Inner Calm in Bagharbari",
+        title: "Yoga Classes in Guwahati: A Complete Guide for Beginners, Children & Adults",
         category: "Yoga & Holistic Health",
-        author: "Certified Yoga Teacher, NOHADAYA",
-        date: "March 5, 2026",
+        author: "Rubi Barman • Certified Yoga Instructor",
+        date: "September 2026",
         readTime: "6 min read",
         content: `
-          <p>The pace of modern urban living in Guwahati brings unique lifestyle challenges: prolonged desk hours, screen fatigue, traffic stress, and shallow breathing patterns. Over time, these manifest as chronic lower back tightness, stiffness across the shoulders and neck, and disrupted sleep quality.</p>
-
-          <h3>The Science of Hatha Yoga & Pranayama</h3>
-          <p>Yoga is not about touching your toes; it is about what you learn on the way down. At NOHADAYA, our certified yoga practitioners guide daily batches focused on functional movement, spine health, and breath regulation:</p>
+          <p>Finding authentic, alignment-focused <strong>yoga classes in Guwahati</strong> is essential for combating modern urban stress, poor posture, and sedentary fatigue. At NOHADAYA in Bagharbari, our daily practice emphasizes mindful motion and breath-led movement.</p>
+          
+          <h3>Why Yoga for Beginners & All Ages?</h3>
+          <p>Whether you are seeking <strong>yoga for beginners</strong>, specialized <strong>yoga for children</strong>, or restorative <strong>yoga for adults</strong>, our small-batch classes cater to every level:</p>
           <ul>
-            <li><strong>Morning Batches (6:00 AM – 7:30 AM)</strong>: Kickstart circulation, awaken the nervous system with Sun Salutations (Surya Namaskar), and boost daytime mental clarity.</li>
-            <li><strong>Evening Batches (5:00 PM – 6:30 PM)</strong>: Decompress spinal tension, release accumulated mental stress through restorative asanas, and regulate cortisol levels.</li>
-            <li><strong>Pranayama (Breathwork)</strong>: Proven techniques including Nadi Shodhana (Alternate Nostril Breathing) and Kapalabhati to expand lung capacity and enhance respiratory health.</li>
+            <li><strong>Morning Yoga (6:00 AM – 8:30 AM)</strong>: Hatha flow and Surya Namaskar to awaken joints, correct spinal posture, and boost metabolism.</li>
+            <li><strong>Evening Yoga (5:30 PM – 6:45 PM)</strong>: Vinyasa unwinding and deep relaxation to melt away desk fatigue and lower stress hormones.</li>
+            <li><strong>Yoga and Flexibility</strong>: Gradual, safe stretching targeting hamstrings, hips, and shoulders.</li>
+            <li><strong>Yoga Breathing Exercises (Pranayama)</strong>: Nadi Shodhana, Kapalabhati, and Bhramari for lung capacity, asthma support, and deep mental poise.</li>
           </ul>
 
-          <h3>Welcoming Beginners in Bagharbari</h3>
-          <p>Whether you have never stepped on a yoga mat before or seek a disciplined group practice near Satgaon and Panjabari, our studio offers a gentle, non-judgmental environment. With fees starting at just <strong>₹500 per month</strong>, prioritizing your well-being has never been more accessible.</p>
+          <h3>Convenient Yoga Studio in Bagharbari</h3>
+          <p>Located on Roseland Road near Satgaon and Panjabari, our studio welcomes beginners with personal posture adjustments and complimentary trial classes.</p>
         `
       },
       {
-        title: "Why Holistic Cognitive & Physical Training is Essential for 21st-Century Kids in Guwahati",
-        category: "Child Brain Development",
-        author: "Academic Director, NOHADAYA",
-        date: "March 8, 2026",
-        readTime: "5 min read",
+        title: "Abacus Classes for Kids in Guwahati: Unlocking Speed Mental Maths & Memory",
+        category: "Abacus Mental Arithmetic",
+        author: "Mrs. Noor Nahar Begum • Master Abacus Trainer",
+        date: "September 2026",
+        readTime: "7 min read",
         content: `
-          <p>Children today face unprecedented digital distractions. Hours spent on passive screen consumption reduce attention spans, dampen natural curiosity, and often lead to physical lethargy. True education must balance intellectual vigor with physical balance and creative expression.</p>
-
-          <h3>The Triad of Mind, Motion & Creativity</h3>
-          <p>When the founders established <strong>NOHADAYA Mind & Motion Studio</strong> in Bagharbari, Guwahati, the vision was clear: to create an integrated ecosystem where a child can develop complete balance:</p>
+          <p>In modern elementary schooling across Assam, children frequently face math anxiety. Structured <strong>abacus classes in Guwahati</strong> transform arithmetic from an intimidating paper chore into a tactile, engaging mental skill.</p>
+          
+          <h3>Key Abacus Benefits for Kids (Ages 5–14)</h3>
           <ul>
-            <li><strong>Mind (Abacus Mental Arithmetic)</strong>: Trains concentration, analytical calculation, photographic memory, and rapid problem solving.</li>
-            <li><strong>Motion (Yoga & Movement)</strong>: Builds core physical posture, emotional grounding, stamina, and breath awareness.</li>
-            <li><strong>Creativity (Calligraphy & Handwriting)</strong>: Instills patience, fine motor control, neat presentation, and aesthetic appreciation.</li>
+            <li><strong>Ideal Abacus Age</strong>: Starting between ages 5 and 14 allows children to capitalize on peak neurological plasticity.</li>
+            <li><strong>Lightning Mental Calculation</strong>: By visualizing the Soroban beads, children compute complex additions, subtractions, and multiplications in seconds (Anzan method).</li>
+            <li><strong>Photographic Memory & Concentration</strong>: Abacus learning engages both left (logic) and right (visualization) brain hemispheres.</li>
+            <li><strong>Abacus Competition Excellence</strong>: Students gain confidence participating in regional and district championships.</li>
           </ul>
 
-          <h3>A Safe, Small-Batch Sanctuary in East Guwahati</h3>
-          <p>Located on Roseland Road near Satgaon Nowapara Jame Masjid, NOHADAYA provides a peaceful, distraction-free sanctuary. Every child is mentored as an individual with progress tracking, parental consultation, and regular opportunity to shine at state and regional competitions.</p>
+          <p>At NOHADAYA, we follow the certified <strong>NE Green Abacus</strong> 8-level syllabus in small batches of 8–10 children.</p>
+        `
+      },
+      {
+        title: "Calligraphy & Handwriting Classes in Guwahati: Improving Penmanship & Cursive Writing",
+        category: "Calligraphy & Handwriting",
+        author: "Mrs. Noor Nahar Begum • Master Calligraphy Instructor",
+        date: "September 2026",
+        readTime: "5 min read",
+        content: `
+          <p>In our digital world of keyboards, fine motor penmanship is declining. Up to 15% of marks in board examinations can be lost due to illegible handwriting. Our <strong>calligraphy classes in Guwahati</strong> help students master clean, legible cursive writing.</p>
+          
+          <h3>The Pillars of Handwriting Improvement</h3>
+          <ul>
+            <li><strong>Pencil Grip & Posture Correction</strong>: Proper ergonomic tripod grasp eliminates hand cramps during 3-hour school tests.</li>
+            <li><strong>Cursive Writing & Speed Drills</strong>: Step-by-step workbook exercises that increase writing pace while maintaining flawless letterforms.</li>
+            <li><strong>Calligraphy for Children & Teens</strong>: Learning Gothic Blackletter and Brush Pen Lettering fosters artistic discipline and aesthetic pride.</li>
+            <li><strong>Daily Handwriting Practice</strong>: 15 minutes of guided daily practice produces noticeable improvement within 4 to 6 weeks.</li>
+          </ul>
+        `
+      },
+      {
+        title: "Foundational Kids Activity Classes in Guwahati: Bridging Brain & Motor Skills",
+        category: "Kids Learning & Development",
+        author: "NOHADAYA Academic Team",
+        date: "September 2026",
+        readTime: "5 min read",
+        content: `
+          <p>Early childhood development requires an integrated balance of cognitive problem solving and physical dexterity. Our specialized <strong>kids activity classes in Guwahati</strong> unite mental arithmetic, fine-motor penmanship, and mindful yoga.</p>
+          
+          <h3>Why Holistic Training Matters</h3>
+          <p>When young learners combine speed calculation with artistic calligraphy and bodily balance, they build neural resilience, longer attention spans, and natural curiosity that benefits every academic subject.</p>
+        `
+      },
+      {
+        title: "Parenting Guide: Replacing Screen Addiction with Structured Learning Hobbies",
+        category: "Parenting & Education",
+        author: "Mrs. Noor Nahar Begum • Studio Director",
+        date: "September 2026",
+        readTime: "6 min read",
+        content: `
+          <p>Excessive smartphone exposure leads to fragmented attention spans and sedentary fatigue in young children. Guwahati parents can redirect this digital energy by introducing structured, engaging offline activities.</p>
+          
+          <h3>Practical Tips for Reducing Screen Time</h3>
+          <ul>
+            <li><strong>Set Physical Routine Anchors</strong>: Enroll children in after-school classes where progress is hands-on and measurable.</li>
+            <li><strong>Celebrate Tangible Progress</strong>: Abacus bead levels and calligraphy portfolios provide immediate, dopamine-rich accomplishments without digital screens.</li>
+            <li><strong>Model Mindful Habits</strong>: Practicing family yoga and quiet reading time at home reinforces classroom discipline.</li>
+          </ul>
+        `
+      },
+      {
+        title: "Inside NOHADAYA: District Abacus Competitions, Yoga Workshops & Exhibitions",
+        category: "NOHADAYA Activities & Milestones",
+        author: "Editorial Desk • NOHADAYA",
+        date: "September 2026",
+        readTime: "4 min read",
+        content: `
+          <p>At NOHADAYA, learning is an active community celebration. Our students participate regularly in district-level abacus championships, International Yoga Day demonstrations, and calligraphy exhibitions in Bagharbari.</p>
+          
+          <p>We celebrate every milestone with accredited level completion certificates under ISO 9001:2015 quality standards and parent felicitations.</p>
+        `
+      },
+      {
+        title: "Guide to Children's After-School Activity Classes Near Satgaon & Panjabari",
+        category: "Local Neighborhood Guides",
+        author: "Bagharbari Community Desk",
+        date: "September 2026",
+        readTime: "6 min read",
+        content: `
+          <p>For families residing in <strong>Satgaon, Panjabari, Six Mile, and VIP Road</strong>, finding reputable activity classes within a 5-minute commute is a major priority.</p>
+          
+          <h3>Why NOHADAYA on Roseland Road is the Top Local Choice</h3>
+          <ul>
+            <li><strong>Convenient Location</strong>: House No. 422, Roseland Road, behind Apple Pie and near Satgaon Nowapara Masjid.</li>
+            <li><strong>Verified Credentials</strong>: ISO 9001:2015 certified studio with certified master instructors.</li>
+            <li><strong>Affordable Tuition</strong>: Transparent fees starting at ₹500/month with zero admission lock-ins.</li>
+            <li><strong>Complimentary Trial Classes</strong>: Free trial pass available across Yoga, Abacus, and Calligraphy.</li>
+          </ul>
+        `
+      },
+      {
+        title: "Top 5 Japanese Sorobans for Children in 2026: Parent's Buying Guide",
+        category: "Abacus & Speed Math Gear",
+        author: "Mrs. Noor Nahar Begum • Master Abacus Trainer",
+        date: "September 2026",
+        readTime: "6 min read",
+        content: `
+          <p>Choosing the right <strong>Soroban abacus</strong> is vital for young learners starting mental arithmetic. An authentic 17-digit Japanese Soroban with a reset button builds lightning-fast finger dexterity and photographic visualization.</p>
+
+          <div style="background:#fffbeb; border:1px solid #fef3c7; border-left:4px solid #f59e0b; padding:14px 18px; border-radius:10px; margin:20px 0; font-size:0.88rem; color:#92400e;">
+            <strong>📢 FTC &amp; Amazon Affiliate Disclosure:</strong> As an Amazon Associate, NOHADAYA earns from qualifying purchases at no extra cost to you (Store ID: <code>nohadaya-21</code>).
+          </div>
+
+          <h3>Top Recommended Soroban Frames on Amazon India</h3>
+          
+          <div style="border:1.5px solid #e2e8f0; border-radius:12px; padding:18px; margin:16px 0; background:#ffffff;">
+            <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:8px;">
+              <span style="background:#1B4332; color:#D4AF37; font-size:0.75rem; font-weight:800; padding:3px 10px; border-radius:16px;">⭐ Instructor Choice • Best Overall</span>
+              <span style="color:#d97706; font-weight:700; font-size:0.9rem;">★★★★★ 4.8 / 5</span>
+            </div>
+            <h4 style="font-size:1.15rem; color:#1B4332; margin:8px 0 4px;">1. Standard 17-Digit Japanese Soroban with Reset Button</h4>
+            <p style="font-size:0.9rem; color:#4b5563; margin-bottom:12px;">Durable ABS resin beads with spring-loaded clearing lever for rapid competition calculation.</p>
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+              <span style="font-weight:700; color:#1B4332;">Approx. ₹399 – ₹599</span>
+              <a href="https://www.amazon.in/gp/aw/d/B0CD2DWHV9?pd_rd_plhdr=t&hsa_cr_id=0&qid=1790185128&sr=1-2-941ebe59-d25b-49d0-b214-12cc5b66c90f&i=specialty-aps&aref=x7zvDi9JGf&_encoding=UTF8&pd_rd_w=9cI0P&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=1Z9SP79R4CY08NK4DDSE&pd_rd_wg=xiJr5&pd_rd_r=79fb8eb2-55b4-452d-8316-41e2a447c80e&th=1&linkCode=ll2&tag=nohadaya-21&linkId=ee757b3c6569e77ae97a6dc6d177e3b3&ref_=as_li_ss_tl" target="_blank" rel="sponsored nofollow noopener" style="background:#FF9900; color:#111; font-weight:800; font-size:0.85rem; padding:8px 18px; border-radius:20px; text-decoration:none;">🛒 Check Price on Amazon &rarr;</a>
+            </div>
+          </div>
+
+          <div style="border:1.5px solid #e2e8f0; border-radius:12px; padding:18px; margin:16px 0; background:#ffffff;">
+            <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:8px;">
+              <span style="background:#2563eb; color:#fff; font-size:0.75rem; font-weight:800; padding:3px 10px; border-radius:16px;">🎨 Best for Ages 4–6</span>
+              <span style="color:#d97706; font-weight:700; font-size:0.9rem;">★★★★☆ 4.6 / 5</span>
+            </div>
+            <h4 style="font-size:1.15rem; color:#1B4332; margin:8px 0 4px;">2. 13-Digit Multi-Color Junior Soroban Frame</h4>
+            <p style="font-size:0.9rem; color:#4b5563; margin-bottom:12px;">Vibrant color-coded rods help young children visually grasp units, tens, and hundreds.</p>
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+              <span style="font-weight:700; color:#1B4332;">Approx. ₹249 – ₹349</span>
+              <a href="https://www.amazon.in/s?k=13+Digit+Kids+Abacus+Soroban&tag=nohadaya-21" target="_blank" rel="sponsored nofollow noopener" style="background:#FF9900; color:#111; font-weight:800; font-size:0.85rem; padding:8px 18px; border-radius:20px; text-decoration:none;">🛒 Check Price on Amazon &rarr;</a>
+            </div>
+          </div>
+
+          <div style="border:1.5px solid #e2e8f0; border-radius:12px; padding:18px; margin:16px 0; background:#ffffff;">
+            <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:8px;">
+              <span style="background:#7c3aed; color:#fff; font-size:0.75rem; font-weight:800; padding:3px 10px; border-radius:16px;">📚 Practice Kit</span>
+              <span style="color:#d97706; font-weight:700; font-size:0.9rem;">★★★★★ 4.9 / 5</span>
+            </div>
+            <h4 style="font-size:1.15rem; color:#1B4332; margin:8px 0 4px;">3. Abacus Speed Math Practice Workbook &amp; Flashcards</h4>
+            <p style="font-size:0.9rem; color:#4b5563; margin-bottom:12px;">500+ progressive addition, subtraction, and multiplication speed drills.</p>
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+              <span style="font-weight:700; color:#1B4332;">Approx. ₹499 – ₹699</span>
+              <a href="https://www.amazon.in/s?k=Abacus+Speed+Math+Practice+Workbook&tag=nohadaya-21" target="_blank" rel="sponsored nofollow noopener" style="background:#FF9900; color:#111; font-weight:800; font-size:0.85rem; padding:8px 18px; border-radius:20px; text-decoration:none;">🛒 Check Price on Amazon &rarr;</a>
+            </div>
+          </div>
+        `
+      },
+      {
+        title: "Best Calligraphy Starter Pens & Practice Kits Under ₹500 in 2026",
+        category: "Calligraphy & Handwriting Gear",
+        author: "Mrs. Noor Nahar Begum • Master Calligraphy Trainer",
+        date: "September 2026",
+        readTime: "5 min read",
+        content: `
+          <p>Proper handwriting posture and pen nib flexibility make an immediate difference in cursive handwriting speed and exam presentation.</p>
+
+          <div style="background:#fffbeb; border:1px solid #fef3c7; border-left:4px solid #f59e0b; padding:14px 18px; border-radius:10px; margin:20px 0; font-size:0.88rem; color:#92400e;">
+            <strong>📢 FTC &amp; Amazon Affiliate Disclosure:</strong> As an Amazon Associate, NOHADAYA earns from qualifying purchases at no extra cost to you (Store ID: <code>nohadaya-21</code>).
+          </div>
+
+          <h3>Top Calligraphy Tools Under ₹500 on Amazon India</h3>
+          
+          <div style="border:1.5px solid #e2e8f0; border-radius:12px; padding:18px; margin:16px 0; background:#ffffff;">
+            <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:8px;">
+              <span style="background:#7a2d50; color:#fff; font-size:0.75rem; font-weight:800; padding:3px 10px; border-radius:16px;">✒️ Gold Standard Chisel Pen</span>
+              <span style="color:#d97706; font-weight:700; font-size:0.9rem;">★★★★★ 4.9 / 5</span>
+            </div>
+            <h4 style="font-size:1.15rem; color:#1B4332; margin:8px 0 4px;">1. Pilot Parallel Chisel-Nib Calligraphy Pen (2.4mm / 3.8mm)</h4>
+            <p style="font-size:0.9rem; color:#4b5563; margin-bottom:12px;">Unique parallel plates create razor-sharp edges for Gothic, Italic, and Roman calligraphy.</p>
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+              <span style="font-weight:700; color:#1B4332;">Approx. ₹480 – ₹550</span>
+              <a href="https://www.amazon.in/s?k=Pilot+Parallel+Calligraphy+Pen&tag=nohadaya-21" target="_blank" rel="sponsored nofollow noopener" style="background:#FF9900; color:#111; font-weight:800; font-size:0.85rem; padding:8px 18px; border-radius:20px; text-decoration:none;">🛒 Check Price on Amazon &rarr;</a>
+            </div>
+          </div>
+
+          <div style="border:1.5px solid #e2e8f0; border-radius:12px; padding:18px; margin:16px 0; background:#ffffff;">
+            <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:8px;">
+              <span style="background:#2563eb; color:#fff; font-size:0.75rem; font-weight:800; padding:3px 10px; border-radius:16px;">🖌️ Brush Lettering</span>
+              <span style="color:#d97706; font-weight:700; font-size:0.9rem;">★★★★★ 4.8 / 5</span>
+            </div>
+            <h4 style="font-size:1.15rem; color:#1B4332; margin:8px 0 4px;">2. Tombow Fudenosuke Brush Pen Set (Twin Pack)</h4>
+            <p style="font-size:0.9rem; color:#4b5563; margin-bottom:12px;">Resilient elastomeric tip gives effortless line variation for modern calligraphy and flourish strokes.</p>
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+              <span style="font-weight:700; color:#1B4332;">Approx. ₹380 – ₹450</span>
+              <a href="https://www.amazon.in/s?k=Tombow+Fudenosuke+Brush+Pen&tag=nohadaya-21" target="_blank" rel="sponsored nofollow noopener" style="background:#FF9900; color:#111; font-weight:800; font-size:0.85rem; padding:8px 18px; border-radius:20px; text-decoration:none;">🛒 Check Price on Amazon &rarr;</a>
+            </div>
+          </div>
+
+          <div style="border:1.5px solid #e2e8f0; border-radius:12px; padding:18px; margin:16px 0; background:#ffffff;">
+            <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:8px;">
+              <span style="background:#ea580c; color:#fff; font-size:0.75rem; font-weight:800; padding:3px 10px; border-radius:16px;">🖐️ Grip Corrector</span>
+              <span style="color:#d97706; font-weight:700; font-size:0.9rem;">★★★★★ 4.8 / 5</span>
+            </div>
+            <h4 style="font-size:1.15rem; color:#1B4332; margin:8px 0 4px;">3. Silicone Ergonomic Tripod Grip Corrector (Pack of 3)</h4>
+            <p style="font-size:0.9rem; color:#4b5563; margin-bottom:12px;">Corrects finger positioning and prevents exam cramps in school children.</p>
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+              <span style="font-weight:700; color:#1B4332;">Approx. ₹149 – ₹220</span>
+              <a href="https://www.amazon.in/s?k=Ergonomic+Pencil+Grip+Corrector+Kids&tag=nohadaya-21" target="_blank" rel="sponsored nofollow noopener" style="background:#FF9900; color:#111; font-weight:800; font-size:0.85rem; padding:8px 18px; border-radius:20px; text-decoration:none;">🛒 Check Price on Amazon &rarr;</a>
+            </div>
+          </div>
+        `
+      },
+      {
+        title: "How to Pick the Best Yoga Mat for Joint Pain & Spine Support in 2026",
+        category: "Yoga & Posture Support Gear",
+        author: "Rubi Barman • Certified Yoga Instructor",
+        date: "September 2026",
+        readTime: "6 min read",
+        content: `
+          <p>Practicing on an overly thin or slippery mat causes knee bruising and wrist strain. A high-density 6mm–8mm TPE mat with alignment lines provides safe joint cushioning for daily morning and evening yoga.</p>
+
+          <div style="background:#fffbeb; border:1px solid #fef3c7; border-left:4px solid #f59e0b; padding:14px 18px; border-radius:10px; margin:20px 0; font-size:0.88rem; color:#92400e;">
+            <strong>📢 FTC &amp; Amazon Affiliate Disclosure:</strong> As an Amazon Associate, NOHADAYA earns from qualifying purchases at no extra cost to you (Store ID: <code>nohadaya-21</code>).
+          </div>
+
+          <h3>Top Yoga Props &amp; Mats on Amazon India</h3>
+          
+          <div style="border:1.5px solid #e2e8f0; border-radius:12px; padding:18px; margin:16px 0; background:#ffffff;">
+            <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:8px;">
+              <span style="background:#1B4332; color:#D4AF37; font-size:0.75rem; font-weight:800; padding:3px 10px; border-radius:16px;">🧘 Top Pick • Joint Cushioning</span>
+              <span style="color:#d97706; font-weight:700; font-size:0.9rem;">★★★★★ 4.9 / 5</span>
+            </div>
+            <h4 style="font-size:1.15rem; color:#1B4332; margin:8px 0 4px;">1. 6mm–8mm Anti-Skid TPE Yoga Mat with Alignment Lines</h4>
+            <p style="font-size:0.9rem; color:#4b5563; margin-bottom:12px;">Laser-engraved alignment lines ensure symmetrical posture for back pain relief.</p>
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+              <span style="font-weight:700; color:#1B4332;">Approx. ₹899 – ₹1,299</span>
+              <a href="https://www.amazon.in/s?k=6mm+TPE+Yoga+Mat+with+Alignment+Lines&tag=nohadaya-21" target="_blank" rel="sponsored nofollow noopener" style="background:#FF9900; color:#111; font-weight:800; font-size:0.85rem; padding:8px 18px; border-radius:20px; text-decoration:none;">🛒 Check Price on Amazon &rarr;</a>
+            </div>
+          </div>
+
+          <div style="border:1.5px solid #e2e8f0; border-radius:12px; padding:18px; margin:16px 0; background:#ffffff;">
+            <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:8px;">
+              <span style="background:#059669; color:#fff; font-size:0.75rem; font-weight:800; padding:3px 10px; border-radius:16px;">🪵 Cork Blocks</span>
+              <span style="color:#d97706; font-weight:700; font-size:0.9rem;">★★★★★ 4.8 / 5</span>
+            </div>
+            <h4 style="font-size:1.15rem; color:#1B4332; margin:8px 0 4px;">2. High-Density Natural Cork Yoga Block (Set of 2)</h4>
+            <p style="font-size:0.9rem; color:#4b5563; margin-bottom:12px;">Provides solid stability and floor elevation for stiff hips and tight hamstrings.</p>
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+              <span style="font-weight:700; color:#1B4332;">Approx. ₹649 – ₹899</span>
+              <a href="https://www.amazon.in/s?k=Cork+Yoga+Blocks+Set+of+2&tag=nohadaya-21" target="_blank" rel="sponsored nofollow noopener" style="background:#FF9900; color:#111; font-weight:800; font-size:0.85rem; padding:8px 18px; border-radius:20px; text-decoration:none;">🛒 Check Price on Amazon &rarr;</a>
+            </div>
+          </div>
+
+          <div style="border:1.5px solid #e2e8f0; border-radius:12px; padding:18px; margin:16px 0; background:#ffffff;">
+            <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:8px;">
+              <span style="background:#2563eb; color:#fff; font-size:0.75rem; font-weight:800; padding:3px 10px; border-radius:16px;">🎗️ 8ft Cotton Strap</span>
+              <span style="color:#d97706; font-weight:700; font-size:0.9rem;">★★★★★ 4.9 / 5</span>
+            </div>
+            <h4 style="font-size:1.15rem; color:#1B4332; margin:8px 0 4px;">3. 8-Foot Organic Cotton Yoga Strap with D-Ring</h4>
+            <p style="font-size:0.9rem; color:#4b5563; margin-bottom:12px;">Essential for safe hamstring lengthening and shoulder mobility drills.</p>
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+              <span style="font-weight:700; color:#1B4332;">Approx. ₹299 – ₹399</span>
+              <a href="https://www.amazon.in/s?k=Cotton+Yoga+Strap+D+Ring+8ft&tag=nohadaya-21" target="_blank" rel="sponsored nofollow noopener" style="background:#FF9900; color:#111; font-weight:800; font-size:0.85rem; padding:8px 18px; border-radius:20px; text-decoration:none;">🛒 Check Price on Amazon &rarr;</a>
+            </div>
+          </div>
         `
       }
     ];
 
-    function openArticleModal(index) {
-      const art = ARTICLES[index];
-      const modal = document.getElementById('articleModal');
-      const content = document.getElementById('modalContentArea');
+    function filterArticles(category) {
+      const cards = document.querySelectorAll('#articlesGrid .blog-card');
+      const buttons = document.querySelectorAll('.filter-pills .filter-btn');
 
-      content.innerHTML = `
-        <span class="card-category cat-abacus">${art.category}</span>
-        <h2>${art.title}</h2>
-        <div class="article-info">
-          <span>✍️ By <strong>${art.author}</strong></span>
-          <span>📅 ${art.date}</span>
-          <span>⏱️ ${art.readTime}</span>
+      buttons.forEach(btn => btn.classList.remove('active'));
+      if (event && event.target) event.target.classList.add('active');
+
+      cards.forEach(card => {
+        const catAttr = card.getAttribute('data-category') || '';
+        if (category === 'all' || catAttr.split(' ').includes(category)) {
+          card.style.display = 'flex';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+
+    function openArticleModal(index) {
+      const article = ARTICLES[index];
+      if (!article) return;
+
+      const modal = document.getElementById('articleModal');
+      const contentArea = document.getElementById('modalContentArea');
+
+      contentArea.innerHTML = `
+        <span class="card-category" style="background:var(--sand);color:var(--primary);font-weight:bold;margin-bottom:12px;display:inline-block;">${article.category}</span>
+        <h1 style="font-family:'Playfair Display',serif;font-size:2rem;color:var(--primary);margin-bottom:12px;line-height:1.3;">${article.title}</h1>
+        <div style="font-size:0.85rem;color:var(--text-muted);margin-bottom:24px;border-bottom:1px solid var(--border);padding-bottom:12px;">
+          <span>✍️ ${article.author}</span> • <span>📅 ${article.date}</span> • <span>⏱️ ${article.readTime}</span>
         </div>
-        <div class="modal-body-text">
-          ${art.content}
+        <div class="article-body-text" style="font-size:1rem;line-height:1.8;color:var(--text);">
+          ${article.content}
         </div>
-        <div class="article-cta-box">
-          <h4>Experience NOHADAYA with a 100% Free Trial</h4>
-          <p>Join a complimentary session in Yoga, Abacus, or Calligraphy at our Bagharbari studio.</p>
-          <a href="../index.html#contact" class="btn-sm-trial" style="display:inline-block; padding: 10px 22px;">Book Free Trial Now</a>
+        <div style="margin-top:30px;padding-top:20px;border-top:1px solid var(--border);display:flex;gap:12px;flex-wrap:wrap;">
+          <a href="../index.html#contact" class="btn-sm-trial" style="display:inline-block;padding:12px 24px;">✨ Book Free Trial Class</a>
+          <a href="https://wa.me/917002604856?text=${encodeURIComponent('Hi NOHADAYA, I read your article on ' + article.title + ' and would like to know more.')}" target="_blank" class="btn-sm-wa" style="display:inline-flex;align-items:center;gap:6px;padding:12px 20px;">💬 Chat on WhatsApp</a>
         </div>
       `;
 
-      modal.classList.add('active');
+      modal.style.display = 'flex';
       modal.setAttribute('aria-hidden', 'false');
       document.body.style.overflow = 'hidden';
     }
 
     function closeArticleModal() {
       const modal = document.getElementById('articleModal');
-      modal.classList.remove('active');
-      modal.setAttribute('aria-hidden', 'true');
-      document.body.style.overflow = '';
+      if (modal) {
+        modal.style.display = 'none';
+        modal.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+      }
     }
 
-    // Close modal on click outside
-    document.getElementById('articleModal').addEventListener('click', (e) => {
-      if (e.target.id === 'articleModal') {
+    window.onclick = function(event) {
+      const modal = document.getElementById('articleModal');
+      if (event.target === modal) {
         closeArticleModal();
       }
     });

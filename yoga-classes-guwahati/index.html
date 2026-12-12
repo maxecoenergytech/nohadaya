@@ -1,11 +1,23 @@
 <!DOCTYPE html>
 <html lang="en" data-theme="light">
 <head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FSJSVWJQ1J"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-FSJSVWJQ1J');
+</script>
+<!-- Google AdSense -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2887274841506101"
+     crossorigin="anonymous"></script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Yoga Classes in Guwahati | Yoga Studio in Bagharbari near Satgaon | NOHADAYA</title>
-  <meta name="description" content="Join certified Yoga classes in Guwahati at NOHADAYA Studio, Bagharbari. Classical Hatha yoga, Vinyasa flow, Pranayama &amp; meditation classes near Satgaon, Panjabari &amp; Six Mile. Free trial available." />
-  <meta name="keywords" content="yoga classes in guwahati, yoga classes in bagharbari, yoga studio in guwahati, yoga classes near satgaon, wellness centre in guwahati, hatha yoga guwahati, vinyasa flow guwahati, pranayama guwahati, Mrs Noor Nahar Begum" />
+  <title>Yoga Classes in Guwahati &amp; Bagharbari | NOHADAYA</title>
+  <meta name="description" content="Certified Yoga classes in Guwahati at NOHADAYA – The Mind &amp; Motion Studio, Bagharbari, Assam. Hatha Yoga, Vinyasa flow, Pranayama &amp; meditation for adults, teens, and beginners. Learn. Move. Create." />
+  <meta name="keywords" content="yoga classes Guwahati, yoga classes Bagharbari, yoga studio Guwahati, yoga classes near Satgaon, yoga classes near Panjabari, yoga classes near Six Mile, beginner yoga Guwahati, yoga classes for adults Guwahati, yoga classes for children Guwahati" />
   <meta name="author" content="Mrs. Noor Nahar Begum" />
   <meta name="robots" content="index, follow" />
 
@@ -999,8 +1011,257 @@
       }
     }
 
-  </style>
+  
+    /* ═══ NAVIGATION DROPDOWN ARCHITECTURE ═══ */
+    .nav-item-dropdown {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+    }
+    .nav-drop-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      cursor: pointer;
+      color: rgba(255,255,255,.88);
+      font-size: .74rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      transition: color .2s;
+      background: none;
+      border: none;
+      padding: 0;
+      font-family: inherit;
+    }
+    .nav-drop-btn:hover, .nav-item-dropdown:hover > .nav-drop-btn {
+      color: var(--gol);
+    }
+    .nav-drop-arrow {
+      font-size: 0.65rem;
+      transition: transform 0.2s ease;
+    }
+    .nav-item-dropdown:hover .nav-drop-arrow {
+      transform: rotate(180deg);
+    }
+    .nav-dropdown-menu {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      min-width: 210px;
+      background: rgba(18, 43, 32, 0.98);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1.5px solid var(--go);
+      border-radius: 12px;
+      padding: 8px 0;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.45);
+      z-index: 1050;
+      list-style: none;
+      margin: 8px 0 0 0;
+    }
+    .nav-item-dropdown:hover .nav-dropdown-menu,
+    .nav-item-dropdown:focus-within .nav-dropdown-menu {
+      display: block;
+    }
+    .nav-dropdown-menu li {
+      width: 100%;
+      padding: 0;
+    }
+    .nav-dropdown-menu a {
+      display: block !important;
+      padding: 9px 18px !important;
+      font-size: 0.78rem !important;
+      font-weight: 700 !important;
+      color: #FFFFFF !important;
+      text-transform: none !important;
+      letter-spacing: 0.5px !important;
+      transition: background 0.2s ease, color 0.2s ease !important;
+      white-space: nowrap !important;
+    }
+    .nav-dropdown-menu a:hover {
+      background: rgba(201, 168, 76, 0.2) !important;
+      color: var(--gol) !important;
+      padding-left: 22px !important;
+    }
+
+    @media (max-width: 768px) {
+      .nav-item-dropdown {
+        flex-direction: column;
+        width: 100%;
+      }
+      .nav-drop-btn {
+        font-size: 0.92rem;
+        padding: 6px 0;
+      }
+      .nav-dropdown-menu {
+        position: static;
+        display: block;
+        background: rgba(255,255,255,0.06);
+        border: 1px solid rgba(201, 168, 76, 0.3);
+        box-shadow: none;
+        width: 100%;
+        margin: 6px 0 10px 0;
+        border-radius: 8px;
+      }
+      .nav-dropdown-menu a {
+        text-align: center !important;
+        padding: 8px 12px !important;
+        font-size: 0.85rem !important;
+      }
+    }
+
+
+    /* ══════ MOBILE HEADER ACTIONS & PROMINENT FREE TRIAL ══════ */
+    .mobile-header-actions {
+      display: none;
+      align-items: center;
+      gap: 8px;
+    }
+    .mob-btn-wa {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      background: #25D366;
+      color: #FFFFFF !important;
+      font-size: 0.76rem;
+      font-weight: 800;
+      padding: 7px 12px;
+      border-radius: 20px;
+      text-decoration: none;
+      box-shadow: 0 2px 8px rgba(37, 211, 102, 0.35);
+      transition: transform 0.15s ease, filter 0.15s ease;
+      white-space: nowrap;
+    }
+    .mob-btn-wa:active {
+      transform: scale(0.96);
+    }
+    .mob-btn-trial {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      background: linear-gradient(135deg, #FFF0A8 0%, #E2B04A 50%, #C99426 100%);
+      color: #122B20 !important;
+      font-size: 0.78rem;
+      font-weight: 900;
+      padding: 8px 14px;
+      border-radius: 22px;
+      text-decoration: none;
+      border: 1.5px solid #FFF8D6;
+      box-shadow: 0 4px 15px rgba(226, 176, 74, 0.5);
+      transition: transform 0.15s ease, filter 0.15s ease;
+      white-space: nowrap;
+      letter-spacing: 0.3px;
+      text-transform: uppercase;
+    }
+    .mob-btn-trial:active {
+      transform: scale(0.96);
+    }
+    .btn-menu-toggle {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      color: #FFFFFF;
+      font-size: 0.82rem;
+      font-weight: 800;
+      padding: 7px 12px;
+      border-radius: 20px;
+      cursor: pointer;
+      font-family: inherit;
+      white-space: nowrap;
+      transition: background 0.2s ease;
+    }
+    .btn-menu-toggle:hover, .btn-menu-toggle:active {
+      background: rgba(255, 255, 255, 0.25);
+    }
+
+    @media (max-width: 900px) {
+      .mobile-header-actions {
+        display: flex;
+      }
+      .btn-menu-toggle {
+        display: inline-flex;
+      }
+      .hbg {
+        display: none !important;
+      }
+      .nav-right .nav-fb, .nav-right .nav-ig {
+        display: none !important;
+      }
+      .nav-ul {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: rgba(13, 32, 24, 0.98);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        padding: 1.5rem 1.8rem 2rem;
+        gap: 1rem;
+        border-top: 1px solid rgba(226, 176, 74, 0.25);
+        border-bottom: 2px solid var(--go);
+        box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        align-items: center;
+        z-index: 1000;
+      }
+      .nav-ul.open {
+        display: flex !important;
+      }
+      .nav-ul li {
+        width: 100%;
+        justify-content: center;
+      }
+      .nav-ul a {
+        font-size: 0.95rem;
+        padding: 8px 0;
+        width: 100%;
+        text-align: center;
+      }
+      .nav-ul .ncta {
+        width: 100%;
+        max-width: 280px;
+        padding: 12px 20px !important;
+        font-size: 0.92rem !important;
+        border-radius: 25px !important;
+        margin-top: 6px;
+        box-shadow: 0 6px 20px rgba(226, 176, 74, 0.45) !important;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .nl strong {
+        font-size: 1.05rem;
+      }
+      .nl small {
+        display: none;
+      }
+      .mob-btn-wa span.mob-text {
+        display: none;
+      }
+      .mob-btn-wa {
+        padding: 7px 9px;
+      }
+      .mob-btn-trial {
+        padding: 7px 11px;
+        font-size: 0.72rem;
+      }
+      .btn-menu-toggle {
+        padding: 7px 9px;
+        font-size: 0.76rem;
+      }
+    }
+
+</style>
   <link rel="stylesheet" href="../css/chatbot.css" />
+  <meta name="google-site-verification" content="YOUR_GOOGLE_SEARCH_CONSOLE_VERIFICATION_CODE" />
 </head>
 <body>
   <!-- Google Tag Manager (noscript) -->
@@ -1009,36 +1270,58 @@
   <!-- End Google Tag Manager (noscript) -->
 
 
-<nav>
+<nav id="nav">
   <div class="nav-in">
     <a href="../" class="nl">
       <img loading="lazy" decoding="async" width="1024" height="1024" src="../images/logo.jpg" alt="NOHADAYA Logo" class="nl-logo" />
-      <div>
-        <strong>NOHADAYA</strong>
-        <small>Mind &amp; Motion Studio</small>
-      </div>
+      <div><strong>NOHADAYA</strong><small>The Mind &amp; Motion Studio</small></div>
     </a>
-        <ul class="nav-ul" id="navMenu">
+
+    <!-- Desktop Navigation Menu -->
+    <ul class="nav-ul" id="nu">
       <li><a href="../">Home</a></li>
-      <li><a href="#overview" class="active">Yoga</a></li>
-      <li><a href="../abacus-classes-guwahati/">Abacus</a></li>
-      <li><a href="../calligraphy-classes-guwahati/">Calligraphy</a></li>
-      <li><a href="#schedule">Timings</a></li>
+      <li><a href="../#about">About</a></li>
+      
+      <!-- Programs Dropdown (Yoga | Abacus | Calligraphy) -->
+      <li class="nav-item-dropdown">
+        <a href="../#programs" class="nav-drop-btn">Programs <span class="nav-drop-arrow">▼</span></a>
+        <ul class="nav-dropdown-menu">
+          <li><a href="../yoga-classes-guwahati/">🧘 Yoga</a></li>
+          <li><a href="../abacus-classes-guwahati/">🔢 Abacus</a></li>
+          <li><a href="../calligraphy-classes-guwahati/">✍️ Calligraphy</a></li>
+          <li><a href="../kids-activity-classes-guwahati/">🌟 Kids Activity</a></li>
+          <li><a href="../handwriting-classes-guwahati/">📝 Handwriting</a></li>
+        </ul>
+      </li>
+
+      <li><a href="../#fees-schedule">Fees &amp; Schedule</a></li>
+      <li><a href="../#achievements">Achievements</a></li>
+      <li><a href="../#gallery">Gallery</a></li>
+      <li><a href="../#reviews">Reviews</a></li>
       <li><a href="../blog/index.html">Blog</a></li>
-      <li><a href="#faq">FAQs</a></li>
-      <li><a href="#" onclick="openTrialModal();return false;" class="ncta" style="white-space:nowrap; padding:8px 16px;">Free Trial</a></li>
+      <li><a href="../#contact">Contact</a></li>
+      <li><a href="#" onclick="openTrialModal();return false;" class="ncta" aria-label="Book Free Trial">✨ Book Free Trial</a></li>
     </ul>
+
+    <!-- Mobile Quick Action Header (☰ Menu | WhatsApp | Book Free Trial) -->
+    <div class="mobile-header-actions">
+      <a href="https://wa.me/917002604856?text=Hi%20NOHADAYA%20Studio%2C%20I%20would%20like%20to%20enquire%20about%20classes" target="_blank" rel="noopener noreferrer" class="mob-btn-wa" aria-label="WhatsApp">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12 0C5.373 0 0 5.373 0 12c0 2.095.542 4.066 1.49 5.782L0 24l6.378-1.459A11.955 11.955 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.944 0-3.77-.528-5.33-1.445L2 21.795l1.283-4.563A9.937 9.937 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+        <span class="mob-text">WhatsApp</span>
+      </a>
+      <a href="#" onclick="openTrialModal();return false;" class="mob-btn-trial" aria-label="Book Free Trial">
+        ✨ Free Trial
+      </a>
+      <button class="btn-menu-toggle" id="hbg" onclick="document.getElementById('nu').classList.toggle('open')" aria-label="Toggle Menu">
+        ☰ Menu
+      </button>
+    </div>
+
     <div class="nav-right">
-      <a href="https://www.facebook.com/share/1MRAeuXqxL/" target="_blank" rel="noopener noreferrer" title="Facebook" style="color:#fff;">
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="white"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
-      </a>
-      <a href="https://www.instagram.com/nohadayastudio" target="_blank" rel="noopener noreferrer" title="Instagram" style="color:#fff;">
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="white"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-      </a>
-      <button class="theme-btn" id="themeBtn" onclick="toggleTheme()" title="Toggle Mode">
+      <!-- Dark/Light Mode Toggle -->
+      <button class="theme-btn" id="themeBtn" onclick="toggleTheme()" title="Toggle Dark/Light Mode" aria-label="Toggle theme">
         <div class="theme-knob" id="themeKnob">☀️</div>
       </button>
-      <button class="hbg" id="hbg" onclick="document.getElementById('navMenu').classList.toggle('open')">☰</button>
     </div>
   </div>
 </nav>
@@ -1050,7 +1333,7 @@
     </div>
     <br/>
     <div class="hero-badge">🪷 A Unit of Mind Castle Mercantile · ISO 9001:2015</div>
-    <h1>Yoga Classes in Guwahati</h1>
+    <h1 class="hero-title">Yoga Classes in Bagharbari, Guwahati</h1>
     <p class="lead">Breathe in peace, strengthen your spine, and discover everyday serenity. Experience authentic <strong>Yoga classes in Guwahati</strong> at NOHADAYA, the premier <strong>yoga studio in Guwahati</strong> and holistic <strong>wellness centre in Guwahati</strong> located in Bagharbari near Satgaon.</p>
     
     <div class="hero-ctas">
@@ -1424,51 +1707,61 @@
     <div class="faq-container">
       <div class="faq-item open">
         <button class="faq-btn" onclick="toggleFaq(this)">
-          <span>Are these yoga classes suitable for complete beginners?</span>
+          <span>What age groups can join?</span>
           <span class="faq-arrow">▼</span>
         </button>
         <div class="faq-ans">
-          Yes, absolutely! Every batch welcomes complete beginners. Mrs. Noor Nahar Begum guides each posture with modifications, ensuring you never strain your muscles while developing initial flexibility and breathing stamina.
+          Our yoga sessions are structured for children (ages 7+), teenagers, working adults, and seniors. We have specialized morning and evening batches tailored to beginner and intermediate practitioners.
         </div>
       </div>
 
       <div class="faq-item">
         <button class="faq-btn" onclick="toggleFaq(this)">
-          <span>What should I bring to my first class?</span>
+          <span>Do beginners need previous experience?</span>
           <span class="faq-arrow">▼</span>
         </button>
         <div class="faq-ans">
-          Wear comfortable, stretchable cotton clothing (track pants or leggings and a t-shirt). Please bring your own yoga mat (studio mats are available for trial attendees) and a small water bottle.
+          No previous yoga experience is required. Our certified instructor guides every posture with step-by-step modifications, ensuring safe alignment, breath coordination, and gradual flexibility development.
         </div>
       </div>
 
       <div class="faq-item">
         <button class="faq-btn" onclick="toggleFaq(this)">
-          <span>What are the monthly fees and are there any registration charges?</span>
+          <span>What should I bring?</span>
           <span class="faq-arrow">▼</span>
         </button>
         <div class="faq-ans">
-          Fee details are provided on direct enquiry based on chosen batch frequency. There are no registration or hidden fees. We also provide a 100% free first trial class.
+          Please bring your personal yoga mat and a water bottle. Clean studio practice mats and props are also available for trial attendees.
         </div>
       </div>
 
       <div class="faq-item">
         <button class="faq-btn" onclick="toggleFaq(this)">
-          <span>Can I join if I suffer from back pain or stiff joints?</span>
+          <span>What should I wear?</span>
           <span class="faq-arrow">▼</span>
         </button>
         <div class="faq-ans">
-          Yes. Many students join specifically to relieve lumbar discomfort, neck stiffness, and sciatica. Please inform the instructor before class so she can recommend safe, therapeutic posture modifications.
+          Wear comfortable, breathable, and stretchable cotton clothing such as track pants, yoga leggings, or t-shirts that allow free movement and easy breathing.
         </div>
       </div>
 
       <div class="faq-item">
         <button class="faq-btn" onclick="toggleFaq(this)">
-          <span>How can I reach NOHADAYA Studio from Satgaon or Panjabari?</span>
+          <span>How much does Yoga cost?</span>
           <span class="faq-arrow">▼</span>
         </button>
         <div class="faq-ans">
-          The studio is located at H/No. 422, Roseland Road, right behind Apple Pie and near Satgaon Nowapara Jame Masjid in Bagharbari. It is a quick 2-minute drive from Satgaon and about 4 minutes from Panjabari.
+          Monthly tuition is transparently set at ₹500/month across morning and evening batches, with zero registration lock-ins. A complimentary 100% free trial class is provided for all new learners.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-btn" onclick="toggleFaq(this)">
+          <span>Where is NOHADAYA located?</span>
+          <span class="faq-arrow">▼</span>
+        </button>
+        <div class="faq-ans">
+          NOHADAYA is located at House No. 422, 1st Floor, Roseland Academy Road, Near Satgaon Nowapara Jame Masjid, Behind Apple Pie, Bagharbari, Guwahati – 781037 (accessible within 2–5 minutes from Satgaon, Panjabari, and Six Mile).
         </div>
       </div>
     </div>
@@ -1504,10 +1797,62 @@
   </div>
 </section>
 
+<!-- ════════ INTERNAL LINKS (YOGA EXPLORER) ════════ -->
+<section class="sec" style="background:var(--bg3, #EAECE4);padding:55px 20px;border-top:1px solid var(--border, rgba(0,0,0,0.08));">
+  <div class="wrap" style="max-width:1150px;margin:0 auto;">
+    <div style="text-align:center;margin-bottom:28px;">
+      <span style="font-size:0.78rem;font-weight:800;text-transform:uppercase;color:var(--go, #C98A22);letter-spacing:1px;background:rgba(212,175,55,0.15);padding:4px 12px;border-radius:12px;">🔗 Yoga Resource Hub</span>
+      <h3 style="font-family:'Playfair Display',serif;font-size:1.6rem;color:var(--gd, #1B4332);margin-top:8px;">Explore Related Pages &amp; Actions</h3>
+    </div>
+    
+    <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(200px, 1fr));gap:16px;">
+      <a href="/schedule/" style="background:var(--card-bg, #fff);padding:16px;border-radius:14px;border:1px solid var(--border, rgba(0,0,0,0.08));text-decoration:none;color:inherit;display:flex;align-items:center;gap:12px;box-shadow:0 4px 15px rgba(0,0,0,0.04);">
+        <span style="font-size:1.6rem;">📅</span>
+        <div>
+          <strong style="display:block;font-size:0.92rem;color:var(--gd, #1B4332);">Yoga → Fees &amp; Schedule</strong>
+          <small style="color:var(--text-mid, #525953);font-size:0.78rem;">Timings &amp; ₹500/mo Plan</small>
+        </div>
+      </a>
+
+      <a href="/instructors/" style="background:var(--card-bg, #fff);padding:16px;border-radius:14px;border:1px solid var(--border, rgba(0,0,0,0.08));text-decoration:none;color:inherit;display:flex;align-items:center;gap:12px;box-shadow:0 4px 15px rgba(0,0,0,0.04);">
+        <span style="font-size:1.6rem;">👩‍🏫</span>
+        <div>
+          <strong style="display:block;font-size:0.92rem;color:var(--gd, #1B4332);">Yoga → Instructor</strong>
+          <small style="color:var(--text-mid, #525953);font-size:0.78rem;">Rubi Barman Profile</small>
+        </div>
+      </a>
+
+      <a href="/reviews/" style="background:var(--card-bg, #fff);padding:16px;border-radius:14px;border:1px solid var(--border, rgba(0,0,0,0.08));text-decoration:none;color:inherit;display:flex;align-items:center;gap:12px;box-shadow:0 4px 15px rgba(0,0,0,0.04);">
+        <span style="font-size:1.6rem;">⭐</span>
+        <div>
+          <strong style="display:block;font-size:0.92rem;color:var(--gd, #1B4332);">Yoga → Reviews</strong>
+          <small style="color:var(--text-mid, #525953);font-size:0.78rem;">5.0★ Practitioner Feedback</small>
+        </div>
+      </a>
+
+      <a href="/contact/" style="background:var(--card-bg, #fff);padding:16px;border-radius:14px;border:1px solid var(--border, rgba(0,0,0,0.08));text-decoration:none;color:inherit;display:flex;align-items:center;gap:12px;box-shadow:0 4px 15px rgba(0,0,0,0.04);">
+        <span style="font-size:1.6rem;">📍</span>
+        <div>
+          <strong style="display:block;font-size:0.92rem;color:var(--gd, #1B4332);">Yoga → Contact &amp; Studio</strong>
+          <small style="color:var(--text-mid, #525953);font-size:0.78rem;">Bagharbari Directions</small>
+        </div>
+      </a>
+
+      <a href="/?trial=open#trial" onclick="openTrialModal('Yoga Trial');return false;" style="background:linear-gradient(135deg, rgba(212,175,55,0.12), rgba(201,138,34,0.2));padding:16px;border-radius:14px;border:1.5px solid var(--gol, #D4AF37);text-decoration:none;color:inherit;display:flex;align-items:center;gap:12px;box-shadow:0 4px 15px rgba(0,0,0,0.04);">
+        <span style="font-size:1.6rem;">✨</span>
+        <div>
+          <strong style="display:block;font-size:0.92rem;color:var(--gd, #1B4332);">Yoga → Free Trial</strong>
+          <small style="color:var(--text-mid, #525953);font-size:0.78rem;">Book Free Trial</small>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
 <div class="modal-overlay" id="trialModal">
   <div class="modal-card">
     <button class="close-btn" onclick="closeTrialModal()">&times;</button>
-    <h3 style="font-family:'Playfair Display',serif;font-size:1.4rem;color:var(--gd);margin-bottom:8px;">Book Your Free Yoga Trial</h3>
+    <h3 style="font-family:'Playfair Display',serif;font-size:1.4rem;color:var(--gd);margin-bottom:8px;">Book Free Trial</h3>
     <p style="font-size:.85rem;color:var(--text-mid);margin-bottom:16px;">Join us on Roseland Road, Bagharbari for a rejuvenating 75-minute session.</p>
 
     <form onsubmit="submitTrialForm(event)">
@@ -1536,12 +1881,12 @@
         <input type="text" id="tf-notes" class="form-ctrl" placeholder="e.g. Beginner, lower back stiffness" />
       </div>
 
-      <button type="submit" class="form-btn">Confirm Free Trial Class</button>
+      <button type="submit" class="form-btn">Book Free Trial</button>
     </form>
   </div>
 </div>
 
-<a href="https://wa.me/917002604856?text=Hi%2C%20I%20am%20interested%20in%20joining%20Yoga%20Classes%20at%20NOHADAYA%20Guwahati." class="fwa" target="_blank" title="Chat on WhatsApp">
+<a href="https://wa.me/917002604856?text=Hi%2C%20I%20am%20interested%20in%20joining%20Yoga%20Classes%20at%20NOHADAYA%20Guwahati." class="fwa" target="_blank" title="WhatsApp Us">
   <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12 0C5.373 0 0 5.373 0 12c0 2.095.542 4.066 1.49 5.782L0 24l6.378-1.459A11.955 11.955 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.944 0-3.77-.528-5.33-1.445L2 21.795l1.283-4.563A9.937 9.937 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
 </a>
 
@@ -1549,39 +1894,48 @@
   <div class="foot-grid">
     <div class="foot-col">
       <h4>NOHADAYA</h4>
-      <p style="margin-bottom:12px;">Mind &amp; Motion Studio, Bagharbari, Guwahati.<br/>A Unit of Mind Castle Mercantile (ISO 9001:2015 Certified).</p>
-      <p style="font-size:.82rem;color:var(--gol);">Certificate No: MCM-QMS-2023-0984<br/>Scope: Holistic Learning &amp; Wellness Education</p>
-    </div>
-
-    <div class="foot-col">
-      <h4>Programs</h4>
-      <li><a href="#overview">🧘 Yoga Classes in Guwahati</a></li>
-      <li><a href="#overview">🌿 Yoga Studio in Bagharbari</a></li>
-      <li><a href="../abacus-classes-guwahati/">🔢 Abacus Training</a></li>
-      <li><a href="../calligraphy-classes-guwahati/">✍️ Calligraphy</a></li>
-      <li><a href="#schedule">📅 Batch Schedule</a></li>
-      <li><a href="#fees">💰 Fee Structure</a></li>
+      <p style="font-size:0.9rem;font-weight:700;color:var(--gol);margin-bottom:6px;">The Mind &amp; Motion Studio</p>
+      <p style="margin-bottom:12px;color:rgba(255,255,255,0.75);">Yoga | Abacus | Calligraphy</p>
+      <p style="font-size:.82rem;color:rgba(255,255,255,0.5);">A Unit of Mind Castle Mercantile<br/>(ISO 9001:2015 Certified · Cert No: MCM-QMS-2023-0984)</p>
     </div>
 
     <div class="foot-col">
       <h4>Quick Links</h4>
       <li><a href="../">Home</a></li>
-      <li><a href="#faq">FAQs</a></li>
-      <li><a href="https://www.facebook.com/share/1MRAeuXqxL/" target="_blank">Facebook Page ↗</a></li>
-      <li><a href="https://www.instagram.com/nohadayastudio" target="_blank">Instagram Profile ↗</a></li>
-      <li><a href="https://maps.app.goo.gl/cJE7DFjCNrw2roVSA?g_st=aw" target="_blank">Google Maps ↗</a></li>
+      <li><a href="../about/">About</a></li>
+      <li><a href="../#programs">Programs</a></li>
+      <li><a href="../schedule/">Fees</a></li>
+      <li><a href="../#achievements">Achievements</a></li>
+      <li><a href="../gallery/">Gallery</a></li>
+      <li><a href="../reviews/">Reviews</a></li>
+      <li><a href="../blog/index.html">Blog</a></li>
+      <li><a href="../contact/">Contact</a></li>
     </div>
 
     <div class="foot-col">
-      <h4>Studio Contact</h4>
-      <p>📍 H/No. 422, Roseland Rd, Near Satgaon Nowapara Masjid, Bagharbari, Guwahati – 781037</p>
-      <p>📱 +91 70026 04856 / +91 70990 79914</p>
+      <h4>Programs</h4>
+      <li><a href="../yoga-classes-guwahati/">Yoga</a></li>
+      <li><a href="../abacus-classes-guwahati/">Abacus</a></li>
+      <li><a href="../calligraphy-classes-guwahati/">Calligraphy</a></li>
+      <li><a href="../handwriting-classes-guwahati/">Handwriting</a></li>
+    </div>
+
+    <div class="foot-col">
+      <h4>Contact &amp; Legal</h4>
+      <p>📞 +91 70026 04856 / +91 70990 79914</p>
+      <p>💬 <a href="https://wa.me/917002604856" style="color:inherit;text-decoration:underline;">WhatsApp Us</a></p>
       <p>📧 nohadayastudio@gmail.com</p>
+      <p>📍 Roseland Rd, Near Satgaon Nowapara Masjid, Bagharbari, Guwahati – 781037</p>
+      <div style="margin-top:14px;padding-top:10px;border-top:1px solid rgba(255,255,255,0.1);">
+        <a href="../privacy-policy/" style="color:rgba(255,255,255,0.7);font-size:0.8rem;margin-right:8px;">Privacy Policy</a> |
+        <a href="../terms-and-conditions/" style="color:rgba(255,255,255,0.7);font-size:0.8rem;margin:0 8px;">Terms</a> |
+        <a href="../refund-policy/" style="color:rgba(255,255,255,0.7);font-size:0.8rem;margin-left:8px;">Refund Policy</a>
+      </div>
     </div>
   </div>
 
   <div class="foot-bottom">
-    <div>© 2026 NOHADAYA – The Mind &amp; Motion Studio. All rights reserved.</div>
+    <div>&copy; 2026 NOHADAYA – The Mind &amp; Motion Studio. All rights reserved.</div>
     <div>Yoga · Abacus · Calligraphy | Guwahati, Assam</div>
   </div>
 </footer>
@@ -1821,5 +2175,6 @@ Notes: ${notes || 'None'}`);
     })();
   </script>
 
+  <script src="../js/tracker.js" defer></script>
 </body>
 </html>
